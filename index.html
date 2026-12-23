@@ -6,9 +6,9 @@
   <meta name="description" content="以 ROBOCON 主赛和机械为重点的公开资料索引。按高校、年份、机构与车型查找图纸、硬件、控制代码和技术文档。">
   <meta name="theme-color" content="#ffffff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <title>RC Archive · ROBOCON 主赛机械开源图鉴</title>
-  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
 </head>
@@ -16,7 +16,7 @@
 <a class="skip" href="#library">跳到资源列表</a>
 <header class="mast">
   <div class="wrap nav">
-    <a class="brand" href="./" aria-label="RC Archive 首页"><img src="./assets/mark.svg" alt=""><b>RC<span>Archive</span></b></a>
+    <a class="brand" href="https://hyx34.github.io/" aria-label="返回 PathFinder Wiki 首页"><b>PathFinder<span>Wiki</span></b></a>
     <nav id="nav" aria-label="主导航">
       <button data-page="index" aria-current="page">开源索引</button>
       <button data-page="teams">高校战队</button>
@@ -33,7 +33,7 @@
   <section class="hero" id="hero">
     <div class="wrap hero-wrap">
       <div class="intro">
-        <h1 id="heading"><span><em>ROBOCON</em> 主赛</span><span><strong>机械</strong>开源图鉴</span></h1>
+        <h1 id="heading"><em>ROBOCON</em> 开源图鉴</h1>
         <p id="desc" hidden></p>
         <form id="search" role="search" autocomplete="off">
           <label for="query" class="sr">全站检索</label>
@@ -42,26 +42,7 @@
           <button type="button" id="clear" hidden aria-label="清空搜索"><i data-i="close"></i></button>
           <kbd id="shortcut">/</kbd>
         </form>
-        <div id="hot"><span>热门搜索</span><button data-search="舵轮">舵轮</button><button data-search="机械臂">机械臂</button><button data-search="夹爪">夹爪</button><button data-search="上台阶">上台阶</button></div>
-      </div>
-      <div class="figure" aria-label="机构检索示意">
-        <svg class="drawing" viewBox="0 0 620 370" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="1" opacity=".45">
-            <ellipse cx="300" cy="251" rx="246" ry="100" stroke-dasharray="5 5"/>
-            <path d="M38 228 383 324M174 339 470 175" stroke-dasharray="12 5 2 5"/>
-            <path d="M30 53h12m-6-6v12M551 310h12m-6-6v12M444 42h12m-6-6v12M63 301h12m-6-6v12"/>
-          </g>
-          <image href="./assets/robot.svg" x="77" y="18" width="440" height="330"/>
-          <g fill="none" stroke="currentColor" stroke-width="1.2">
-            <path d="M215 115 172 76H92M485 137 523 96h50M329 285l108 20h78"/>
-          </g>
-          <g fill="currentColor" stroke="white" stroke-width="2">
-            <circle cx="215" cy="115" r="4.3"/><circle cx="485" cy="137" r="4.3"/><circle cx="329" cy="285" r="4.3"/>
-          </g>
-        </svg>
-        <button class="point p1" data-search="机械臂">机械臂<i data-i="out"></i></button>
-        <button class="point p2" data-search="夹爪">夹爪<i data-i="out"></i></button>
-        <button class="point p3" data-search="底盘">移动底盘<i data-i="out"></i></button>
+        <div id="hot"><span>快速搜索</span><button data-search="舵轮">舵轮</button><button data-search="机械臂">机械臂</button><button data-search="夹爪">夹爪</button><button data-search="上台阶">上台阶</button><button data-search="底盘">底盘</button></div>
       </div>
     </div>
   </section>

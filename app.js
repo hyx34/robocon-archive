@@ -33,8 +33,8 @@ $$('[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i))
 const esc = s => String(s??'').replace(/[&"'<>]/g,c=>({'&':'&amp;','"':'&quot;',"'":'&#39;','<':'&lt;','>':'&gt;'}[c]))
 const distinct = a=>Array.from(new Set(a.filter(Boolean)))
 const store = {
-  get(k,f) {try{return JSON.parse(localStorage.getItem('rca.'+k))??f}catch{return f}},
-  set(k,v) {try{localStorage.setItem('rca.'+k,JSON.stringify(v));return true}catch{return false}}
+  get(k,f) {try{return JSON.parse((k==='dark'?localStorage.getItem('pfwiki.dark'):null)??localStorage.getItem('rca.'+k))??f}catch{return f}},
+  set(k,v) {try{localStorage.setItem(k==='dark'?'pfwiki.dark':'rca.'+k,JSON.stringify(v));return true}catch{return false}}
 }
 let timer
 function say(message) {
@@ -53,6 +53,7 @@ function paint(dark){
   $('meta[name=theme-color]').content=dark?'#121b2c':'#ffffff'
 }
 paint(store.get('dark',false))
+window.addEventListener('storage',e=>{if(e.key==='pfwiki.dark')paint(store.get('dark',false))})
 $('#theme').onclick=()=>{
   const dark=!document.documentElement.classList.contains('dark')
   store.set('dark',dark)
@@ -100,7 +101,7 @@ const pageSize=12, modal=$('#details'), qbox=$('#query')
 const originalHead=$('#heading').innerHTML
 const savedValue=store.get('saved',[])
 let records=[], favs=new Set(Array.isArray(savedValue)?savedValue:[]), current='', state={...initial}
-let layout=store.get('layout','grid')==='list'?'list':'grid'
+let layout=store.get('layout','list')==='list'?'list':'grid'
 let opts={}
 function withParams(item=''){
   const p=new URLSearchParams()
@@ -173,19 +174,6 @@ function rows(){
 
 
 // These original schematics represent subjects, not a team's CAD.
-function imageFor(x){
-  const special={'gh-r93':'chassis','rc-4319':'grip','bbs-1941530':'lift','rc-3240':'arm','rc-852':'arm','gh-r196':'board'}
-  if(special[x.id])return special[x.id]
-  const s=x.title+' '+x.tags.join(' ')
-  for(const [re,k] of [
-    [/舵轮|轮毂|全向轮|麦轮/,'wheel'],[/夹爪|夹持|吸盘|末端|抓取/,'grip'],
-    [/机械臂|双臂|关节/,'arm'],[/台阶|升降|龙门|抬升|建塔/,'lift'],
-    [/激光|定位|视觉|雷达|相机|感知|导航/,'sensor'],[/主控|驱动|CAN|电源|电路|单片|电容|开发板|遥控/,'board'],
-    [/整车|底盘/,'chassis'],[/传动|机械|减速/,'gear']
-  ]) if(re.test(s))return k
-  return {硬件:'board',电控:'board',算法:'sensor',机械:'gear',综合:'chassis',文档:'gear'}[x.type]
-}
-function art(x){return '<img class="part" width="100" height="100" alt="" src="./assets/parts/'+imageFor(x)+'.svg">'}
 function saveBtn(x,wide=false){
   const yes=favs.has(x.id),label=yes?'移出收藏':'加入收藏'
   return '<button class="save '+(wide?'wide':'')+'" data-save="'+x.id+'" aria-label="'+label+'" title="'+label+'" aria-pressed="'+yes+'">'+icon('bookmark')+(wide?(yes?'已收藏':'收藏'):'')+'</button>'
@@ -205,7 +193,7 @@ function card(x){
     '<div class="record-head">'+info(x)+saveBtn(x)+'</div>'+
     '<div class="record-core"><div class="text">'+
     '<h2><button data-id="'+x.id+'" aria-label="'+school+' '+title+'，查看详情">'+title+'</button></h2>'+
-    '<div class="school">'+icon('school')+'<span>'+school+'</span></div></div>'+art(x)+'</div>'+
+    '<div class="school">'+icon('school')+'<span>'+school+'</span></div></div></div>'+
     '<div class="record-base">'+tagList(x,2)+
     external(x.url,(x.platform==='GitHub'?icon('github'):'')+esc(x.platform),'source')+'</div></article>'
 }
@@ -320,14 +308,14 @@ function show(id,write=true){
   feedback.searchParams.set('title','[补充或纠错] '+[x.school,x.year,x.title].filter(Boolean).join(' · '))
   feedback.searchParams.set('source',x.url)
   openSheet('<div class="sheet-body">'+
-    '<div class="display">'+art(x)+'<small>机构示意</small></div>'+info(x)+
+    info(x)+
     '<h2 id="detail-title">'+esc(x.title)+'</h2><button class="school school-btn" data-team="'+esc(x.school)+'">'+icon('school')+
     esc(distinct([x.school,x.team]).join(' · '))+icon('next')+'</button><p>'+esc(x.summary)+'</p>'+tagList(x,8,true)+
     '<div class="actions">'+external(x.url,'前往'+(x.platform==='GitHub'?' GitHub':'原始资料'),'primary')+saveBtn(x,true)+
     '<button id="copy" class="iconbtn" title="复制分享链接" aria-label="复制分享链接">'+icon('link')+'</button></div>'+
     '<div class="address">'+esc(url.hostname+decodeSafe(url.pathname))+'</div>'+
     (x.links.length?'<h3>文件与关联入口</h3>'+x.links.map(l=>external(l.url,'<span>'+esc(l.label)+'</span>','dir')).join(''):'')+
-    relatedHtml+'<p class="footnote">插图仅示意资料主题。同一队的图纸和程序可能来自不同版本，使用前请对照原作者说明和授权范围。</p>'+
+    relatedHtml+'<p class="footnote">同一队的图纸和程序可能来自不同版本，使用前请对照原作者说明和授权范围。</p>'+
     external(feedback.href,'补充或纠正这份资料','dir feedback')+'</div>')
   if(write)updateURL(adding)
 }
@@ -336,7 +324,7 @@ function about(){
   openSheet('<div class="sheet-body"><h2 id="detail-title">关于 RC Archive</h2>'+
     '<p>面向 ROBOCON 参赛者的非官方开源资料索引。首页默认显示主赛机械资料，点搜索框输入关键词可跨赛项和分类查找。</p>'+
     '<h3>收录范围</h3><p>当前收录 '+records.length+' 个独立地址。主链接按地址计数，分支、文件与关联链接不重复统计。部分 RC 资料由作者发布在其他赛事社区。</p>'+
-    '<p>“机械设计”也包括明确附带 CAD 或图纸的综合项目。资料涵盖设计分享、技术文档和公开工程，网站不托管第三方工程文件。插图为原创示意，实车以原帖为准。</p>'+
+    '<p>“机械设计”也包括明确附带 CAD 或图纸的综合项目。资料涵盖设计分享、技术文档和公开工程，网站不托管第三方工程文件。</p>'+
     '<h3>使用与维护</h3><p>按 / 聚焦搜索，多个词用空格分隔。可以通过详情分享按钮复制链接。收藏只保存在当前浏览器。若发现标注有误或链接失效，欢迎提交修正。</p>'+
     external(formURL,'投稿与纠错','dir')+
     external('https://github.com/hyx34/robocon-archive','查看项目仓库','dir')+'</div>')
