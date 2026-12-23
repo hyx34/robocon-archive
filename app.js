@@ -5,8 +5,6 @@ const $$ = s => [...document.querySelectorAll(s)]
 const icons = {
   out:'M6 18 18 6M6.5 6H18v11.5',
   search:'M20.5 20.5 16 16M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',
-  moon:'M20.5 14A8.7 8.7 0 0 1 10 3.5 8.75 8.75 0 1 0 20.5 14Z',
-  sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0',
   bookmark:'M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z',
   grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
   list:'M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5',
@@ -33,8 +31,8 @@ $$('[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i))
 const esc = s => String(s??'').replace(/[&"'<>]/g,c=>({'&':'&amp;','"':'&quot;',"'":'&#39;','<':'&lt;','>':'&gt;'}[c]))
 const distinct = a=>Array.from(new Set(a.filter(Boolean)))
 const store = {
-  get(k,f) {try{return JSON.parse((k==='dark'?localStorage.getItem('pfwiki.dark'):null)??localStorage.getItem('rca.'+k))??f}catch{return f}},
-  set(k,v) {try{localStorage.setItem(k==='dark'?'pfwiki.dark':'rca.'+k,JSON.stringify(v));return true}catch{return false}}
+  get(k,f) {try{return JSON.parse(localStorage.getItem('rca.'+k))??f}catch{return f}},
+  set(k,v) {try{localStorage.setItem('rca.'+k,JSON.stringify(v));return true}catch{return false}}
 }
 let timer
 function say(message) {
@@ -44,22 +42,6 @@ function say(message) {
   clearTimeout(timer)
   timer=setTimeout(()=>t.classList.remove('show'),2200)
 }
-function paint(dark){
-  document.documentElement.classList.toggle('dark',dark)
-  const title=dark?'切换浅色模式':'切换深色模式'
-  $('#theme').innerHTML=icon(dark?'sun':'moon')
-  $('#theme').title=title
-  $('#theme').setAttribute('aria-label',title)
-  $('meta[name=theme-color]').content=dark?'#121b2c':'#ffffff'
-}
-paint(store.get('dark',false))
-window.addEventListener('storage',e=>{if(e.key==='pfwiki.dark')paint(store.get('dark',false))})
-$('#theme').onclick=()=>{
-  const dark=!document.documentElement.classList.contains('dark')
-  store.set('dark',dark)
-  paint(dark)
-}
-
 const extraTypes=['算法','硬件','综合','文档']
 const formURL=$('#contribute').href
 const categories = {

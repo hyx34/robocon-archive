@@ -21,7 +21,7 @@ function fixture(t) {
   for (const path of ['data', 'scripts', 'assets']) mkdirSync(join(base, path))
   copyFileSync(new URL('./build.mjs', import.meta.url), join(base, 'scripts/build.mjs'))
   const write = (path, content) => writeFileSync(join(base, path), content)
-  for (const f of ['index.html', 'app.js', 'styles.css']) write(f, 'test')
+  for (const f of ['index.html', 'app.js', 'styles.css', 'theme.css', 'theme.js']) write(f, 'test')
   const run = () => spawnSync(process.execPath, ['scripts/build.mjs'], { cwd: base, encoding: 'utf8' })
   return { base, write, run }
 }
@@ -39,7 +39,7 @@ test('分册按文件名合并，只输出站点文件，重复构建会移除�
   const output = join(base, 'dist')
   const rows = () => JSON.parse(readFileSync(join(output, 'catalog.json'), 'utf8'))
   assert.deepEqual(rows(), [item, next])
-  assert.deepEqual(readdirSync(output).sort(), ['app.js', 'assets', 'catalog.json', 'index.html', 'styles.css'])
+  assert.deepEqual(readdirSync(output).sort(), ['app.js', 'assets', 'catalog.json', 'index.html', 'styles.css', 'theme.css', 'theme.js'])
   assert.deepEqual(readdirSync(join(output, 'assets')), ['icon.svg'])
   write('data/a.json', '[]')
   assert.equal(run().status, 0)

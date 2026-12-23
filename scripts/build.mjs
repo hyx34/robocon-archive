@@ -7,7 +7,7 @@ import { dirname, extname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const pages = ['index.html', 'app.js', 'styles.css']
+const pages = ['index.html', 'app.js', 'styles.css', 'theme.css', 'theme.js']
 const assets = new Set(['.svg', '.png', '.jpg', '.jpeg', '.webp', '.avif', '.ico', '.gif',
   '.woff2', '.woff', '.ttf', '.otf', '.css', '.mjs', '.js', '.json'])
 const fields = ['id', 'title', 'school', 'team', 'year', 'track', 'type', 'robot',
