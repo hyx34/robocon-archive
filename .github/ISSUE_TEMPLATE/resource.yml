@@ -1,0 +1,35 @@
+name: ROBOCON 资料投稿与纠错
+description: 推荐公开资料、补充关联工程，或报告错误标注和失效链接。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请在标题里写明学校、赛季和资料主题。优先收录主赛机械资料和配套电控。
+        这里的内容会公开。请只引用公开原帖或仓库，不要填写个人联系方式、密码或私密链接。
+  - type: dropdown
+    id: change
+    attributes:
+      label: 这次想做什么
+      options:
+        - 推荐新资料
+        - 补充关联工程或图纸
+        - 纠正条目内容
+        - 报告链接失效或申请移除
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 公开资料地址
+      description: 优先贴原作者的仓库或发布帖。纠错时也可以贴本站的分享链接。
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 资料看点或需要修改的地方
+      description: 注明队伍、赛季、车型及对应的机构或文件。纠错时请附上可核对的出处。
+      placeholder: 例如 R2 升降总装在机械目录，配套电控在另一分支。
+    validations:
+      required: true

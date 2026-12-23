@@ -1,6 +1,6 @@
 # RC Archive · ROBOCON 主赛机械开源图鉴
 
-[打开网站](https://hyx34.github.io/robocon-archive/)　·　[高校战队](https://hyx34.github.io/robocon-archive/?page=teams)　·　[全部资料](https://hyx34.github.io/robocon-archive/?page=index)　·　[补充或纠错](https://github.com/hyx34/robocon-archive/issues/new)
+[打开网站](https://hyx34.github.io/robocon-archive/)　·　[高校战队](https://hyx34.github.io/robocon-archive/?page=teams)　·　[全部资料](https://hyx34.github.io/robocon-archive/?page=index)　·　[补充或纠错](https://github.com/hyx34/robocon-archive/issues/new?template=resource.yml)
 
 - 从主赛机械图纸入手，查同一台车的控制、硬件和算法。专项赛、国际赛及通用模块可以在赛项中切换。
 - 按 `/` 聚焦搜索框，校名、队名、车型和机构名可以用空格组合。试试 [华工 R1 接线](https://hyx34.github.io/robocon-archive/?q=华工+R1+接线) 或 [上台阶](https://hyx34.github.io/robocon-archive/?q=上台阶)。

@@ -60,6 +60,7 @@ $('#theme').onclick=()=>{
 }
 
 const extraTypes=['算法','硬件','综合','文档']
+const formURL=$('#contribute').href
 const categories = {
   '':['全部分类','grid'], '机械':['机械设计','cube'], '电控':['电控','bolt'], '算法':['算法视觉','code'],
   '硬件':['硬件','board'], '综合':['综合项目','layers'], '文档':['技术文档','book']
@@ -88,7 +89,7 @@ function enrich(x) {
   const cad=x.type==='综合'&&x.tags.some(k=>/^(图纸|CAD|机械图纸|装配体)$/.test(k))
   const topic=x.track==='主赛'?topics[x.year]:''
   const text=normalize([x.school,x.team,x.title,x.year,x.track,x.robot,x.type,categories[x.type][0],
-    topic,platform,x.summary,x.url,...x.aliases,...x.tags,...x.links.map(l=>l.label)].join(' | '))
+    topic,platform,x.summary,new URL(x.url).pathname,...x.aliases,...x.tags,...x.links.map(l=>l.label)].join(' | '))
   const rank=recommended.indexOf(x.id)
   return {...x,platform,text,cad,rank:rank<0?1000:rank}
 }
@@ -143,7 +144,7 @@ function rows(){
   const data=records.filter(x=>(state.page!=='saved'||favs.has(x.id))
     &&(state.page!=='teams'||groupNames.test(x.school))
     &&(!state.school||state.school===x.school)
-    &&matches(x.text,words)
+    &&(matches(x.text,words)||x.url===state.q.trim())
     &&(!state.track||state.track===x.track)
     &&(!state.year||String(x.year)===state.year)
     &&(!state.robot||x.robot.split(' + ').includes(state.robot))
@@ -315,6 +316,9 @@ function show(id,write=true){
   const related=records.filter(r=>r.id!==id&&r.school===x.school&&x.year&&r.year===x.year&&r.track===x.track&&groupNames.test(x.school)&&!x.links.some(l=>l.url===r.url)).slice(0,4)
   const relatedHtml=related.length?'<h3>同校同赛季</h3>'+related.map(r=>'<button class="dir" data-id="'+r.id+'"><span>'+esc(r.title)+'</span>'+icon('next')+'</button>').join(''):''
   const url=new URL(x.url)
+  const feedback=new URL(formURL)
+  feedback.searchParams.set('title','[补充或纠错] '+[x.school,x.year,x.title].filter(Boolean).join(' · '))
+  feedback.searchParams.set('source',x.url)
   openSheet('<div class="sheet-body">'+
     '<div class="display">'+art(x)+'<small>机构示意</small></div>'+info(x)+
     '<h2 id="detail-title">'+esc(x.title)+'</h2><button class="school school-btn" data-team="'+esc(x.school)+'">'+icon('school')+
@@ -323,7 +327,8 @@ function show(id,write=true){
     '<button id="copy" class="iconbtn" title="复制分享链接" aria-label="复制分享链接">'+icon('link')+'</button></div>'+
     '<div class="address">'+esc(url.hostname+decodeSafe(url.pathname))+'</div>'+
     (x.links.length?'<h3>文件与关联入口</h3>'+x.links.map(l=>external(l.url,'<span>'+esc(l.label)+'</span>','dir')).join(''):'')+
-    relatedHtml+'<p class="footnote">插图仅示意资料主题。同一队的图纸和程序可能来自不同版本，使用前请对照原作者说明和授权范围。</p></div>')
+    relatedHtml+'<p class="footnote">插图仅示意资料主题。同一队的图纸和程序可能来自不同版本，使用前请对照原作者说明和授权范围。</p>'+
+    external(feedback.href,'补充或纠正这份资料','dir feedback')+'</div>')
   if(write)updateURL(adding)
 }
 function decodeSafe(path){try{return decodeURI(path)}catch{return path}}
@@ -333,7 +338,7 @@ function about(){
     '<h3>收录范围</h3><p>当前收录 '+records.length+' 个独立地址。主链接按地址计数，分支、文件与关联链接不重复统计。部分 RC 资料由作者发布在其他赛事社区。</p>'+
     '<p>“机械设计”也包括明确附带 CAD 或图纸的综合项目。资料涵盖设计分享、技术文档和公开工程，网站不托管第三方工程文件。插图为原创示意，实车以原帖为准。</p>'+
     '<h3>使用与维护</h3><p>按 / 聚焦搜索，多个词用空格分隔。可以通过详情分享按钮复制链接。收藏只保存在当前浏览器。若发现标注有误或链接失效，欢迎提交修正。</p>'+
-    external('https://github.com/hyx34/robocon-archive/issues/new','投稿与纠错','dir')+
+    external(formURL,'投稿与纠错','dir')+
     external('https://github.com/hyx34/robocon-archive','查看项目仓库','dir')+'</div>')
 }
 

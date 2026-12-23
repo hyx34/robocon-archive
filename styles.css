@@ -446,6 +446,7 @@ a.primary:hover,button.primary:not(:disabled):hover{color:white;background:#1648
 }
 @media(max-width:410px){
   #filters{grid-template-columns:repeat(4,minmax(0,1fr)) 24px;gap:5px}
+  #filters .reset{width:24px}
   #filters .select{padding:0 3px;gap:2px}
   .category-line{gap:11px}
 }

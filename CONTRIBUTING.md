@@ -6,6 +6,8 @@
 
 ## 选哪个入口
 
+只想推荐链接，可以登录 GitHub 填写[投稿与纠错表单](https://github.com/hyx34/robocon-archive/issues/new?template=resource.yml)。从站内某份资料详情的底部进入，表单链接会带上对应标题和原始地址。提交的内容公开可见，经核对并收录到数据分册后才会出现在站内。
+
 在相应分册按项目名、队名或主地址查重。已有项目可在 `links` 增补接线表、机械目录、分支和原作者说明。不同年份、不同机器人或不同板卡版本应写明区别。同一原帖发布多台车时，共用一条主记录，按车型标注关联链接。
 
 若 ROBOCON 项目首发在 RoboMaster 论坛，仍可引用该帖。纯 RM 赛事资料请到 [RoboMaster 社区](https://bbs.robomaster.com/article) 查看。
