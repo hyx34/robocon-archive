@@ -1,0 +1,3231 @@
+[
+  {
+    "id": "gh-r99",
+    "title": "Mid360 雷达使用说明",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "MID-360"
+    ],
+    "summary": "Mid360 使用说明。仓库名为 Vision。",
+    "url": "https://github.com/JNUSSR/Vision",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r97",
+    "title": "DJI A 板基础驱动",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "驱动",
+      "BSP"
+    ],
+    "summary": "DJI A 板 BSP。说明页可查先看这里（必读）、开发建议。",
+    "url": "https://github.com/JNUSSR/Template_BSP_DJI_A_Board",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r98",
+    "title": "DM02 板基础驱动",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "驱动",
+      "CAN",
+      "FDCAN",
+      "BSP"
+    ],
+    "summary": "DM02 板 BSP。说明页可查配置与构建、FDCAN 与 A 板保持一致。",
+    "url": "https://github.com/JNUSSR/Templete_dm02",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r195",
+    "title": "H723 工程模板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2025,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "H7"
+    ],
+    "summary": "H723 工程模板。仓库名为 RC2025_H723STD。",
+    "url": "https://github.com/SCUT-RobotIC/RC2025_H723STD",
+    "links": [
+      {
+        "label": "R1 电控 · 4340 版本",
+        "url": "https://github.com/SCUT-RobotIC/2025_R1_4340_available"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r184",
+    "title": "FDCAN 与 3508 电机控制",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机",
+      "CAN",
+      "FDCAN",
+      "H7",
+      "PID",
+      "3508"
+    ],
+    "summary": "H7、FDCAN 与 3508 PID 练习。",
+    "url": "https://github.com/SCUT-RobotIC/H7-FDCAN-CAN-PID-3508",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r187",
+    "title": "M3508 位置环与速度环",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "串口",
+      "调试",
+      "3508"
+    ],
+    "summary": "M3508 角度和速度环，串口调试。",
+    "url": "https://github.com/SCUT-RobotIC/M3508-PID-CONTROL",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r190",
+    "title": "电机 PID 仿真模型",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "电机",
+      "仿真",
+      "PID"
+    ],
+    "summary": "MATLAB 电机 PID 模型。",
+    "url": "https://github.com/SCUT-RobotIC/PID_3508_MATLAB",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r186",
+    "title": "红外通信板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "通信"
+    ],
+    "summary": "红外通信板。说明页可查改进空间。",
+    "url": "https://github.com/SCUT-RobotIC/IR_Communication",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r207",
+    "title": "RoboLidar 雷达驱动",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "驱动"
+    ],
+    "summary": "RoboLidar V65/V90 的 ROS 驱动。",
+    "url": "https://github.com/SCUT-RobotIC/Skylandx_ros_driver",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r199",
+    "title": "遥控器发送端",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2025,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控"
+    ],
+    "summary": "遥控端。可从 Core 查起。",
+    "url": "https://github.com/SCUT-RobotIC/Remoter2025",
+    "links": [
+      {
+        "label": "遥控器接收端",
+        "url": "https://github.com/SCUT-RobotIC/RemoterReceiver"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r200",
+    "title": "遥控器接收端",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控"
+    ],
+    "summary": "接收端。可从 Config、Core 查起。",
+    "url": "https://github.com/SCUT-RobotIC/RemoterReceiver",
+    "links": [
+      {
+        "label": "遥控器发送端",
+        "url": "https://github.com/SCUT-RobotIC/Remoter2025"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r182",
+    "title": "RobotIC 实验室知识库",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "实验室知识库。说明页可查自动生成知识库与侧边栏、特殊排序。",
+    "url": "https://github.com/SCUT-RobotIC/docs",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r110",
+    "title": "EtherCAT 控制工程",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "EtherCAT"
+    ],
+    "summary": "EtherCAT 控制工程。可从 robot_communication、ros_ecat_msgs 查起。",
+    "url": "https://github.com/KetenBieber/gdut_rc_ecat_controls",
+    "links": [],
+    "aliases": [
+      "广工",
+      "KetenBieber"
+    ]
+  },
+  {
+    "id": "gh-r111",
+    "title": "H7 实时固件",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "H7",
+      "BSP"
+    ],
+    "summary": "H7 实时固件。可从 APP、BSP 查起。",
+    "url": "https://github.com/KetenBieber/gdut_rc_embedded_fw",
+    "links": [],
+    "aliases": [
+      "广工",
+      "KetenBieber"
+    ]
+  },
+  {
+    "id": "gh-r41",
+    "title": "ROS 控制工程",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "ROS 控制。仓库名为 rc_control。",
+    "url": "https://github.com/gdut-robocon/rc_control",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r42",
+    "title": "机构动作与底盘控制器",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "底盘"
+    ],
+    "summary": "动作与底盘控制器。可从 chassis_controllers 查起。",
+    "url": "https://github.com/gdut-robocon/rc_controllers",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r43",
+    "title": "机器人决策",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "决策"
+    ],
+    "summary": "决策。可从 launch、src 查起。",
+    "url": "https://github.com/gdut-robocon/rc_decision",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r44",
+    "title": "机器人描述与网格模型",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "机器人描述与网格。可从 config、launch 查起。",
+    "url": "https://github.com/gdut-robocon/rc_description",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r40",
+    "title": "ROS 参数配置",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "参数配置。可从 config、launch 查起。",
+    "url": "https://github.com/gdut-robocon/rc_config",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r39",
+    "title": "ROS 启动配置",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "启动配置。可从 launch、scripts 查起。",
+    "url": "https://github.com/gdut-robocon/rc_bringup",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r47",
+    "title": "机器人导航",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "导航"
+    ],
+    "summary": "导航。可从 config、launch 查起。",
+    "url": "https://github.com/gdut-robocon/rc_navigation",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r49",
+    "title": "雷达模块",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达"
+    ],
+    "summary": "雷达。可从 launch、src 查起。",
+    "url": "https://github.com/gdut-robocon/rc_radar",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r52",
+    "title": "视觉模块",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉"
+    ],
+    "summary": "视觉。说明页可查作用、代码解释。",
+    "url": "https://github.com/gdut-robocon/rc_visual",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r45",
+    "title": "STM32 电控框架",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "STM32 框架。仓库名为 RC_FRAMEWORK_STM32。",
+    "url": "https://github.com/gdut-robocon/RC_FRAMEWORK_STM32",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r51",
+    "title": "STM32 硬件抽象层",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "HAL 层。仓库名为 rc_stm32_hal。",
+    "url": "https://github.com/gdut-robocon/rc_stm32_hal",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r48",
+    "title": "机器人操作手册",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "操作手册。仓库首页仅见说明文件。",
+    "url": "https://github.com/gdut-robocon/rc_operation_manual",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r46",
+    "title": "硬件设计课程",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "硬件课程。说明页可查性格方面。",
+    "url": "https://github.com/gdut-robocon/rc_hardware_lesson",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r50",
+    "title": "机器人入门资料",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "入门资料。可从 config、hardware 查起。",
+    "url": "https://github.com/gdut-robocon/rc_start_lesson",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r37",
+    "title": "团队 ROS 运行环境",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "团队 ROS 运行环境。仓库名为 RC-ROS。",
+    "url": "https://github.com/gdut-robocon/RC-ROS",
+    "links": [],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r54",
+    "title": "分组项目 · R1",
+    "school": "广东工业大学",
+    "team": "第 11 期二组",
+    "year": null,
+    "track": "通用",
+    "type": "综合",
+    "robot": "R1",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "R1 项目，分组练习或参赛车身份待核。",
+    "url": "https://github.com/gdut-robocon11-second-group/robocon-r1",
+    "links": [
+      {
+        "label": "分组项目 · R2",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-r2"
+      },
+      {
+        "label": "分组项目公共驱动库",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-library"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "GDUT",
+      "gdut-robocon11-second-group"
+    ]
+  },
+  {
+    "id": "gh-r55",
+    "title": "分组项目 · R2",
+    "school": "广东工业大学",
+    "team": "第 11 期二组",
+    "year": null,
+    "track": "通用",
+    "type": "综合",
+    "robot": "R2",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "广工第 11 期二组的 R2 项目，未确认比赛实装版本。",
+    "url": "https://github.com/gdut-robocon11-second-group/robocon-r2",
+    "links": [
+      {
+        "label": "分组项目 · R1",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-r1"
+      },
+      {
+        "label": "分组项目公共驱动库",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-library"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "GDUT",
+      "gdut-robocon11-second-group"
+    ]
+  },
+  {
+    "id": "gh-r53",
+    "title": "分组项目公共驱动库",
+    "school": "广东工业大学",
+    "team": "第 11 期二组",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "驱动"
+    ],
+    "summary": "第 11 期二组 R1 与 R2 项目的公共驱动库。",
+    "url": "https://github.com/gdut-robocon11-second-group/robocon-library",
+    "links": [
+      {
+        "label": "分组项目 · R1",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-r1"
+      },
+      {
+        "label": "分组项目 · R2",
+        "url": "https://github.com/gdut-robocon11-second-group/robocon-r2"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "GDUT",
+      "gdut-robocon11-second-group"
+    ]
+  },
+  {
+    "id": "gh-r254",
+    "title": "全场定位",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "定位"
+    ],
+    "summary": "全场定位。说明页可查硬件平台、通讯协议a。",
+    "url": "https://github.com/XJU-Hurricane-Team/XJU-Position",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r249",
+    "title": "消息通信协议",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "通信"
+    ],
+    "summary": "消息协议。仓库名为 message-protocol。",
+    "url": "https://github.com/XJU-Hurricane-Team/message-protocol",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r250",
+    "title": "STM32 驱动库",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "驱动",
+      "STM32"
+    ],
+    "summary": "STM32 驱动库。说明页可查Motor文件夹、Display文件夹。",
+    "url": "https://github.com/XJU-Hurricane-Team/STM32-Driver",
+    "links": [
+      {
+        "label": "STM32 板级驱动与电机控制",
+        "url": "https://rcbbs.top/t/topic/875"
+      }
+    ],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r252",
+    "title": "STM32 工程模板",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "STM32 模板。说明页可查工程切换、切换编译器。",
+    "url": "https://github.com/XJU-Hurricane-Team/STM32-Template",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r253",
+    "title": "STM32 外设测试",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "外设独立测试。说明页可查设计规范、测试程序。",
+    "url": "https://github.com/XJU-Hurricane-Team/stm32xxxx_test",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r247",
+    "title": "局域网无线调试工具",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "调试"
+    ],
+    "summary": "无线调试工具。说明页可查Avahi 与 Windows 代理、无线烧录。",
+    "url": "https://github.com/XJU-Hurricane-Team/LAN-Debug-Server",
+    "links": [
+      {
+        "label": "J-Link 无线调试与串口",
+        "url": "https://rcbbs.top/t/topic/3741"
+      }
+    ],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XJU-Hurricane-Team"
+    ]
+  },
+  {
+    "id": "gh-r79",
+    "title": "IMU 使用示例",
+    "school": "华中科技大学",
+    "team": "HUST",
+    "year": 2025,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "IMU"
+    ],
+    "summary": "IMU 使用示例。仓库名为 library_imu_demo。",
+    "url": "https://github.com/HUSTROBOCON/library_imu_demo",
+    "links": [],
+    "aliases": [
+      "华科",
+      "华中科大",
+      "HUSTROBOCON"
+    ]
+  },
+  {
+    "id": "gh-r80",
+    "title": "示波与调试工具",
+    "school": "华中科技大学",
+    "team": "HUST",
+    "year": 2025,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "调试"
+    ],
+    "summary": "示波与调试。仓库名为 platform-vofa。",
+    "url": "https://github.com/HUSTROBOCON/platform-vofa",
+    "links": [],
+    "aliases": [
+      "华科",
+      "华中科大",
+      "HUSTROBOCON"
+    ]
+  },
+  {
+    "id": "gh-r154",
+    "title": "HI05R 里程计",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "里程计"
+    ],
+    "summary": "HI05R 里程计。仓库名为 HI05R_-Odometer。",
+    "url": "https://github.com/njustup70/HI05R_-Odometer",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r160",
+    "title": "Reactor70 电控框架",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "控制"
+    ],
+    "summary": "Reactor70 电控框架。说明页可查架构接口设计、系统架构图。",
+    "url": "https://github.com/njustup70/Reactor70",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r152",
+    "title": "电控驱动库",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "驱动"
+    ],
+    "summary": "电子控制驱动库。说明页可查已经存在的库。",
+    "url": "https://github.com/njustup70/EleconLibs",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r153",
+    "title": "C 板框架移植",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "控制"
+    ],
+    "summary": "C 板框架移植。可从 Bsps、Core 查起。",
+    "url": "https://github.com/njustup70/GeneralFramework_C",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r157",
+    "title": "MuJoCo 底盘仿真",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "底盘",
+      "仿真",
+      "MuJoCo"
+    ],
+    "summary": "MuJoCo 底盘仿真。可从 src 查起。",
+    "url": "https://github.com/njustup70/mujoco",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r163",
+    "title": "UP70 视觉项目",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉"
+    ],
+    "summary": "视觉仓。说明页可查D 命令与离线工具、定会踩的坑。",
+    "url": "https://github.com/njustup70/up70_vision",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r33",
+    "title": "MTI 硬件工程合集",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "硬件"
+    ],
+    "summary": "硬件工程文件。仓库名为 MTI-Hardware-Projects。",
+    "url": "https://github.com/FJUTMTI/MTI-Hardware-Projects",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "FJUTMTI"
+    ]
+  },
+  {
+    "id": "gh-r34",
+    "title": "MTI 知识库",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "导航"
+    ],
+    "summary": "知识库。说明页可查快速导航、技术文档。",
+    "url": "https://github.com/FJUTMTI/MTI-Knowledge-Base",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "FJUTMTI"
+    ]
+  },
+  {
+    "id": "gh-r18",
+    "title": "上下位机串口桥",
+    "school": "重庆大学",
+    "team": "ConQU",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "下位机",
+      "串口"
+    ],
+    "summary": "上下位机串口桥，广西科技大学 R2 文档明确提及。",
+    "url": "https://github.com/ConQU2026/auto_serial_bridge",
+    "links": [
+      {
+        "label": "R2 抓取、放置与整机任务",
+        "url": "https://github.com/WangSteve123/LCR_2026_R2_Ros"
+      },
+      {
+        "label": "R2 底盘、台阶与机械臂控制",
+        "url": "https://github.com/WangSteve123/2026_RoboCon_LCR_R2_V2"
+      }
+    ],
+    "aliases": [
+      "重大",
+      "ConQU2026"
+    ]
+  },
+  {
+    "id": "gh-r63",
+    "title": "H723 主从板控制",
+    "school": "桂林航天工业学院",
+    "team": "漓光",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "主控",
+      "H7"
+    ],
+    "summary": "主控 H723 与从板的控制固件。",
+    "url": "https://github.com/heartpain-kong/LGRobotSystem",
+    "links": [
+      {
+        "label": "R2 机械臂运动学与底盘联动",
+        "url": "https://github.com/heartpain-kong/R2_ARM"
+      }
+    ],
+    "aliases": [
+      "heartpain-kong"
+    ]
+  },
+  {
+    "id": "gh-r228",
+    "title": "机器人训练环境",
+    "school": "南华大学",
+    "team": "衡山Π",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "uw_rl_mjlab 训练环境与机器人任务说明。",
+    "url": "https://github.com/uwvwko-zzz/uw_rl_mjlab",
+    "links": [
+      {
+        "label": "四足机器人训练",
+        "url": "https://github.com/uwvwko-zzz/uw-himloco"
+      }
+    ],
+    "aliases": [
+      "南华",
+      "uwvwko-zzz"
+    ]
+  },
+  {
+    "id": "gh-r68",
+    "title": "算法组培训资料",
+    "school": "广州美术学院",
+    "team": "艺创",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "培训"
+    ],
+    "summary": "算法培训。仓库名为 Alg_Team_Tutorial。",
+    "url": "https://github.com/HGZQ1/Alg_Team_Tutorial",
+    "links": [],
+    "aliases": [
+      "广美",
+      "GAFA",
+      "HGZQ1"
+    ]
+  },
+  {
+    "id": "gh-r146",
+    "title": "3508 电机 CAN 转接板",
+    "school": "东北大学",
+    "team": "ACTION",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电机",
+      "转接板",
+      "CAN",
+      "3508"
+    ],
+    "summary": "东北大学 ACTION 实验室的 3508 电机 CAN 转接板。接插件与板型以原作者发布的版本为准。",
+    "url": "https://github.com/NEUACTION/rm3508_can_opensource",
+    "links": [],
+    "aliases": [
+      "NEU",
+      "NEUACTION"
+    ]
+  },
+  {
+    "id": "gh-r143",
+    "title": "ACTION 硬件库",
+    "school": "东北大学",
+    "team": "ACTION",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "硬件"
+    ],
+    "summary": "硬件库。仓库名为 ACTION_Hardware_Library。",
+    "url": "https://github.com/NEUACTION/ACTION_Hardware_Library",
+    "links": [],
+    "aliases": [
+      "NEU",
+      "NEUACTION"
+    ]
+  },
+  {
+    "id": "gh-r134",
+    "title": "下位机调试",
+    "school": "河北工程大学",
+    "team": "UPRE",
+    "year": 2027,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "下位机",
+      "调试"
+    ],
+    "summary": "下位机调试。可从 Core 查起。",
+    "url": "https://github.com/MaoMaoWong/Debug",
+    "links": [],
+    "aliases": [
+      "河北工程",
+      "MaoMaoWong"
+    ]
+  },
+  {
+    "id": "gh-i166",
+    "title": "XJTURC 团队文档",
+    "school": "西安交通大学",
+    "team": "XJTU",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "XJTURC 文档。说明页可查技术栈、快速开始。",
+    "url": "https://github.com/XJRCAdmin/XJTURCDocs",
+    "links": [],
+    "aliases": [
+      "西交",
+      "XJRCAdmin"
+    ]
+  },
+  {
+    "id": "gh-r133",
+    "title": "状态机决策框架",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "决策",
+      "状态机"
+    ],
+    "summary": "按说明页的架构分层和状态机设计，查找机器人动作与决策逻辑。",
+    "url": "https://github.com/Lumivers/robocon-fsm",
+    "links": [],
+    "aliases": [
+      "中北",
+      "Lumivers"
+    ]
+  },
+  {
+    "id": "gh-r138",
+    "title": "YOLO 算子加速",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "YOLO 算子加速。说明页可查模型与接口。",
+    "url": "https://github.com/MTFTau-5/YOLO_operator_RC",
+    "links": [],
+    "aliases": [
+      "中北",
+      "MTFTau-5"
+    ]
+  },
+  {
+    "id": "gh-r83",
+    "title": "嵌入式通用框架",
+    "school": "西南大学",
+    "team": "两江",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "控制"
+    ],
+    "summary": "2023–2024 嵌入式通用框架。",
+    "url": "https://github.com/jelly2187/SWULJRC",
+    "links": [],
+    "aliases": [
+      "SWU",
+      "jelly2187"
+    ]
+  },
+  {
+    "id": "gh-p147",
+    "title": "校内赛 A2 主控通信",
+    "school": "武汉大学",
+    "team": "",
+    "year": 2026,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "主控",
+      "通信"
+    ],
+    "summary": "校内赛 A2 主控，训练项目。说明页可查项目概览、通信架构。",
+    "url": "https://github.com/YE5508/2026-In-House-Competition-H7-Communication",
+    "links": [],
+    "aliases": [
+      "武大",
+      "WHU",
+      "YE5508"
+    ]
+  },
+  {
+    "id": "gh-i25",
+    "title": "A 板基础工程",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "教程"
+    ],
+    "summary": "A 板工程。说明页可查示例程序、教程文档。",
+    "url": "https://github.com/CQUPTHXC/BoardA",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-i27",
+    "title": "达妙电机驱动封装",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动"
+    ],
+    "summary": "达妙电机封装。说明页可查全局类图、简化层级类图。",
+    "url": "https://github.com/CQUPTHXC/DMMotorCtrl",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-i29",
+    "title": "CAN 通信库",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "通信",
+      "CAN"
+    ],
+    "summary": "CAN 通信库。说明页可查枚举类型、消息结构体。",
+    "url": "https://github.com/CQUPTHXC/HXC_CAN",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-i30",
+    "title": "HXC A 板项目",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "控制"
+    ],
+    "summary": "A 板项目。可从 Core、User 查起。",
+    "url": "https://github.com/CQUPTHXC/HXCBoardA",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-i33",
+    "title": "功率控制",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "功率"
+    ],
+    "summary": "功率控制。可从 Core、RobotPowerControl.ioc 查起。",
+    "url": "https://github.com/CQUPTHXC/RobotPowerControl",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-r172",
+    "title": "ESP 电机控制库",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机"
+    ],
+    "summary": "ESP 电机控制库，来自 322 帖。",
+    "url": "https://github.com/CQUPTHXC/DJIMotorCtrlESP",
+    "links": [
+      {
+        "label": "R1 整车电控与 ESP32",
+        "url": "https://rcbbs.top/t/topic/322"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-r23",
+    "title": "无线开关功率计",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "功率"
+    ],
+    "summary": "无线开关功率计。说明页可查点击打开嘉立创工程链接、不想了解代码请跳转固件烧录。",
+    "url": "https://github.com/CQUPTHXC/wireless-switching-power-meter",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "CQUPTHXC"
+    ]
+  },
+  {
+    "id": "gh-r30",
+    "title": "视觉组培训",
+    "school": "山东科技大学",
+    "team": "OVERTURN",
+    "year": 2026,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "视觉",
+      "培训"
+    ],
+    "summary": "视觉培训。说明页可查部分功能。",
+    "url": "https://github.com/Exiang2005/overturn-robocon2026-",
+    "links": [],
+    "aliases": [
+      "Exiang2005"
+    ]
+  },
+  {
+    "id": "gh-r272",
+    "title": "视觉夏令营",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "视觉"
+    ],
+    "summary": "视觉夏令营。仓库名为 LIMITI_SUMMER_CAMP_CV。",
+    "url": "https://github.com/Zzzingzzz/LIMITI_SUMMER_CAMP_CV",
+    "links": [],
+    "aliases": [
+      "电科",
+      "UESTC",
+      "Zzzingzzz"
+    ]
+  },
+  {
+    "id": "gh-r273",
+    "title": "串口通信库",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "通信",
+      "串口",
+      "调试"
+    ],
+    "summary": "串口库，链接已转入组织。说明页可查推荐串口调试助手。",
+    "url": "https://github.com/UESTC-LIMITI-VISION/Uart_Library",
+    "links": [
+      {
+        "label": "视觉组串口通信教程",
+        "url": "https://rcbbs.top/t/topic/891"
+      }
+    ],
+    "aliases": [
+      "电科",
+      "UESTC",
+      "UESTC-LIMITI-VISION"
+    ]
+  },
+  {
+    "id": "gh-p159",
+    "title": "机械臂控制 V2",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "机械臂"
+    ],
+    "summary": "机械臂 V2。可从 UserCode、robotic-arm-v2.ioc 查起。",
+    "url": "https://github.com/HITSZ-WTRobot/robotic-arm-v2",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p167",
+    "title": "底盘控制器",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "底盘"
+    ],
+    "summary": "底盘控制器。可从 UserCode、chassis_controller.ioc 查起。",
+    "url": "https://github.com/HITSZ-WTRobot/chassis_controller",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p168",
+    "title": "电机驱动",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动"
+    ],
+    "summary": "电机驱动。说明页可查支持的电机类型、基本思路。",
+    "url": "https://github.com/HITSZ-WTRobot/motor_drivers",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p170",
+    "title": "C++ 电机驱动",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动",
+      "C++"
+    ],
+    "summary": "电机驱动 C++ 重构。可从 UserCode 查起。",
+    "url": "https://github.com/HITSZ-WTRobot/motor_drivers_cpp",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p175",
+    "title": "红外模块",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "控制"
+    ],
+    "summary": "红外相关模块。可从 UserCode、User_Drivers 查起。",
+    "url": "https://github.com/HITSZ-WTRobot/Infrared",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p174",
+    "title": "二维码通信",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "通信"
+    ],
+    "summary": "二维码通信。仓库名为 qrcode_communication。",
+    "url": "https://github.com/HITSZ-WTRobot/qrcode_communication",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p176",
+    "title": "V2.1 主控板测试",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "主控"
+    ],
+    "summary": "V2.1 主控板测试。可从 UserCode、tools 查起。",
+    "url": "https://github.com/HITSZ-WTRobot/CoreV2.1_FullTest",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "HITSZ-WTRobot"
+    ]
+  },
+  {
+    "id": "gh-p173",
+    "title": "DT35 激光测距驱动",
+    "school": "河北科技大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "激光",
+      "驱动",
+      "DT35"
+    ],
+    "summary": "DT35 激光测距驱动。可从 Core 查起。",
+    "url": "https://github.com/HebustRobocon/DT35",
+    "links": [],
+    "aliases": [
+      "河北科大",
+      "HebustRobocon"
+    ]
+  },
+  {
+    "id": "gh-p172",
+    "title": "ESP32 遥控器",
+    "school": "河北科技大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控",
+      "ESP32"
+    ],
+    "summary": "ESP32 遥控器。说明页可查启动流程、次开发。",
+    "url": "https://github.com/HebustRobocon/ESP32RemoteControl",
+    "links": [],
+    "aliases": [
+      "河北科大",
+      "HebustRobocon"
+    ]
+  },
+  {
+    "id": "gh-i51",
+    "title": "多相机检测",
+    "school": "北京科技大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "传感器"
+    ],
+    "summary": "多相机检测。说明页可查北京科技大学 MEI 竞技机器人团队、传感器组 R2摄像头工程源码。",
+    "url": "https://github.com/FKSJDSCZ/USTB_MEI_Camera",
+    "links": [],
+    "aliases": [
+      "北科",
+      "USTB",
+      "FKSJDSCZ"
+    ]
+  },
+  {
+    "id": "gh-i50",
+    "title": "绝对式光电码盘图案生成器",
+    "school": "南方科技大学",
+    "team": "SUSTech",
+    "year": null,
+    "track": "通用",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "编码器",
+      "光电",
+      "码盘"
+    ],
+    "summary": "绝对值光电编码器的码盘图案生成工具，仓库提供网页入口。",
+    "url": "https://github.com/fjienan/abs-encoder-disc",
+    "links": [
+      {
+        "label": "R2 机械臂控制",
+        "url": "https://github.com/dxxphy/2026_R2_arm"
+      }
+    ],
+    "aliases": [
+      "南科大",
+      "fjienan"
+    ]
+  },
+  {
+    "id": "gh-i118",
+    "title": "编码器与里程计",
+    "school": "香港理工大学",
+    "team": "PolyU",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "编码器",
+      "里程计"
+    ],
+    "summary": "编码器与里程计。仓库名为 POS_Robocon。",
+    "url": "https://github.com/SamsonChau/POS_Robocon",
+    "links": [],
+    "aliases": [
+      "港理工",
+      "SamsonChau"
+    ]
+  },
+  {
+    "id": "gh-p143",
+    "title": "电控资料检索工具",
+    "school": "厦门大学",
+    "team": "RCS",
+    "year": 2027,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "电控工具与资料检索，按队内工具归类。",
+    "url": "https://github.com/XMU-RCS-rc/dsh4rcs",
+    "links": [],
+    "aliases": [
+      "厦大",
+      "XMU-RCS-rc"
+    ]
+  },
+  {
+    "id": "gh-p1",
+    "title": "下位机夏令营练习",
+    "school": "AAAxiaohuangyu",
+    "team": "",
+    "year": 2027,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "下位机"
+    ],
+    "summary": "2027 赛季训练项目，供下位机开发入门参考。",
+    "url": "https://github.com/AAAxiaohuangyu/2027ROBOCONSummerCamp",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p98",
+    "title": "AirCTRL 气动控制板与协议",
+    "school": "officialGitHubAdministrator",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "气动",
+      "气泵",
+      "电磁阀",
+      "接线"
+    ],
+    "summary": "AirCTRL 气动节点，先看接口接线、485、PROTOCOL.md 与气泵电磁阀。账号名不代表赛事官方。",
+    "url": "https://github.com/officialGitHubAdministrator/AirCTRL",
+    "links": [
+      {
+        "label": "接口和接线",
+        "url": "https://github.com/officialGitHubAdministrator/AirCTRL#2-%E6%8E%A5%E5%8F%A3%E5%AE%9A%E4%B9%89%E4%B8%8E%E7%A1%AC%E4%BB%B6%E6%8E%A5%E7%BA%BF"
+      },
+      {
+        "label": "通道对应",
+        "url": "https://github.com/officialGitHubAdministrator/AirCTRL#22-%E6%B0%94%E5%8A%A8%E9%A9%B1%E5%8A%A8%E6%9D%BF%E6%8E%A5%E5%8F%A3%E4%B8%8E%E9%80%9A%E9%81%93%E5%AF%B9%E5%BA%94pwrsch"
+      },
+      {
+        "label": "通信协议",
+        "url": "https://github.com/officialGitHubAdministrator/AirCTRL/blob/master/PROTOCOL.md"
+      },
+      {
+        "label": "协议头文件",
+        "url": "https://github.com/officialGitHubAdministrator/AirCTRL/blob/master/Common/airctrl_proto.h"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p151",
+    "title": "四轴机械臂下位机",
+    "school": "zecheng1209",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "下位机",
+      "CAN"
+    ],
+    "summary": "四轴机械臂下位机，RobStride、双 CAN 与 USB CDC，赛季待核。",
+    "url": "https://github.com/zecheng1209/27_ARM_LOWER_4axis-",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p21",
+    "title": "雷达串口与定位",
+    "school": "bonbon-rj",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "定位",
+      "串口"
+    ],
+    "summary": "雷达串口与定位。说明页可查硬件支持、代码思路。",
+    "url": "https://github.com/bonbon-rj/RC_LaserScan",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i95",
+    "title": "SCURC 导航仿真",
+    "school": "OH1412",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "导航",
+      "仿真"
+    ],
+    "summary": "SCURC 导航仿真。可从 src 查起。",
+    "url": "https://github.com/OH1412/SCURC_Nav_Sim",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i184",
+    "title": "雷达与固定地图定位仿真",
+    "school": "yubohann",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "定位",
+      "仿真",
+      "MID-360"
+    ],
+    "summary": "MID-360、FAST-LIO2 与固定地图定位仿真。",
+    "url": "https://github.com/yubohann/Robocon-mid360-autonomy-stack",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r6",
+    "title": "四舵轮 MuJoCo 仿真",
+    "school": "522lang",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "舵轮",
+      "仿真",
+      "MuJoCo"
+    ],
+    "summary": "四舵轮 MuJoCo 仿真。说明页可查在启动命令后添加参数、参数一览。",
+    "url": "https://github.com/522lang/Mujoco_Swerve",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r165",
+    "title": "迷你驱动与绝对值编码器",
+    "school": "oh-mycaptain",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "编码器",
+      "驱动"
+    ],
+    "summary": "VESC 迷你驱动与绝对值编码器。",
+    "url": "https://github.com/oh-mycaptain/VESC-mini-robocon",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r10",
+    "title": "控制板与 PCB 合集",
+    "school": "ambitously",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "PCB"
+    ],
+    "summary": "含 RC 控制板的混合硬件库。说明页可查工程列表、安全与隐私检查。",
+    "url": "https://github.com/ambitously/JLCEDA-Contest-PCBs",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r169",
+    "title": "单目物块与颜色预测",
+    "school": "petershe1by",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "单目物块与颜色预测练习。说明页可查Python PnP示例、文件与坐标约定。",
+    "url": "https://github.com/petershe1by/robocon-vision-lab",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r129",
+    "title": "RB 下位机",
+    "school": "LjiaruiAT",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "RB",
+    "tags": [
+      "下位机"
+    ],
+    "summary": "RB 下位机。可从 Core 查起。",
+    "url": "https://github.com/LjiaruiAT/ROBOCON_RB",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r105",
+    "title": "二代发球机构控制",
+    "school": "KD-RC2024",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "发球",
+      "图纸"
+    ],
+    "summary": "KD-RC2024 公布的二代发球机构控制资料，仓库可见 port.c，未确认配套图纸。",
+    "url": "https://github.com/KD-RC2024/JiGou",
+    "links": [
+      {
+        "label": "R3 参赛项目",
+        "url": "https://github.com/KD-RC2024/RC2025-R3"
+      },
+      {
+        "label": "R3 底盘",
+        "url": "https://github.com/KD-RC2024/RC2025-R3-Chassis"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-r107",
+    "title": "R3 底盘",
+    "school": "KD-RC2024",
+    "team": "",
+    "year": 2025,
+    "track": "通用",
+    "type": "电控",
+    "robot": "R3",
+    "tags": [
+      "底盘"
+    ],
+    "summary": "R3 底盘固件，可查 BaseLib 和 Bsp，具体分项待核。",
+    "url": "https://github.com/KD-RC2024/RC2025-R3-Chassis",
+    "links": [
+      {
+        "label": "二代发球机构控制",
+        "url": "https://github.com/KD-RC2024/JiGou"
+      },
+      {
+        "label": "R3 参赛项目",
+        "url": "https://github.com/KD-RC2024/RC2025-R3"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-r106",
+    "title": "R3 参赛项目",
+    "school": "KD-RC2024",
+    "team": "",
+    "year": 2025,
+    "track": "通用",
+    "type": "综合",
+    "robot": "R3",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "KD-RC2024 发布的 R3 工程，具体分项待核。",
+    "url": "https://github.com/KD-RC2024/RC2025-R3",
+    "links": [
+      {
+        "label": "二代发球机构控制",
+        "url": "https://github.com/KD-RC2024/JiGou"
+      },
+      {
+        "label": "R3 底盘",
+        "url": "https://github.com/KD-RC2024/RC2025-R3-Chassis"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "rc-741",
+    "title": "SolidWorks 机械图纸",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "SolidWorks",
+      "图纸"
+    ],
+    "summary": "原帖提供机械图纸，标注 SolidWorks 2023 和 x_t 格式。赛季未确认。",
+    "url": "https://rcbbs.top/t/topic/741",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-630",
+    "title": "机械图纸汇总",
+    "school": "河北科技大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "机械图纸汇总入口。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/630",
+    "links": [],
+    "aliases": [
+      "河北科大"
+    ]
+  },
+  {
+    "id": "rc-945",
+    "title": "RobotIC 硬件设计合集",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "主控",
+      "PWM"
+    ],
+    "summary": "原帖中旧链接已失效，可使用关联的立创主页和主控扩展、PWM 隔离板项目。",
+    "url": "https://rcbbs.top/t/topic/945",
+    "links": [
+      {
+        "label": "立创主页",
+        "url": "https://oshwhub.com/roboticlib"
+      },
+      {
+        "label": "H723 扩展",
+        "url": "https://oshwhub.com/roboticlib/rc-zhu-kong-kuo-zhan-h723zgt6"
+      },
+      {
+        "label": "PWM 隔离",
+        "url": "https://oshwhub.com/roboticlib/2025rc-guang-ou-ge-li-pwm"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "bbs-812411",
+    "title": "无缝换电分电板 · 发布说明",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电路",
+      "分电",
+      "换电"
+    ],
+    "summary": "RobotIC 无缝换电分电板的发布说明，电路设计可查关联的立创项目。",
+    "url": "https://bbs.robomaster.com/article/812411",
+    "links": [
+      {
+        "label": "同一立创作品",
+        "url": "https://oshwhub.com/roboticlib/wu-feng-huan-dian-fen-dian-ban"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "rc-936",
+    "title": "ESP32 硬件设计参考",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "ESP32"
+    ],
+    "summary": "ESP32 硬件设计参考。",
+    "url": "https://rcbbs.top/t/topic/936",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-3739",
+    "title": "MCU Viewer 调试教程",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "调试",
+      "教程"
+    ],
+    "summary": "MCU Viewer 调试变量和曲线查看。",
+    "url": "https://rcbbs.top/t/topic/3739",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-3736",
+    "title": "STM32 上电启动流程",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "STM32 上电启动流程说明。",
+    "url": "https://rcbbs.top/t/topic/3736",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-203",
+    "title": "电控夏令营学习资料",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": 2023,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "电控组夏令营线上学习资料。",
+    "url": "https://rcbbs.top/t/topic/203",
+    "links": [],
+    "aliases": [
+      "电科",
+      "UESTC"
+    ]
+  },
+  {
+    "id": "rc-875",
+    "title": "STM32 板级驱动与电机控制",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动",
+      "STM32"
+    ],
+    "summary": "STM32 板级驱动与电机。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/875",
+    "links": [
+      {
+        "label": "驱动库",
+        "url": "https://github.com/XJU-Hurricane-Team/STM32-Driver"
+      }
+    ],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-3741",
+    "title": "J-Link 无线调试与串口",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "串口",
+      "调试"
+    ],
+    "summary": "J-Link 无线调试和串口。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/3741",
+    "links": [
+      {
+        "label": "项目",
+        "url": "https://github.com/XJU-Hurricane-Team/LAN-Debug-Server"
+      }
+    ],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-1073",
+    "title": "飓风团队文档",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "队伍文档入口。",
+    "url": "https://rcbbs.top/t/topic/1073",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU"
+    ]
+  },
+  {
+    "id": "rc-1641",
+    "title": "F405 双 CAN 转接板",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "转接板",
+      "CAN"
+    ],
+    "summary": "F405 的 CAN 转接板，作者注明未上车。",
+    "url": "https://rcbbs.top/t/topic/1641",
+    "links": [],
+    "aliases": [
+      "中北"
+    ]
+  },
+  {
+    "id": "rc-2067",
+    "title": "LIBDRV 无刷电机驱动",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动"
+    ],
+    "summary": "LIBDRV 无刷驱动器。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/2067",
+    "links": [
+      {
+        "label": "LIBDRV 无刷电机驱动板",
+        "url": "https://oshwhub.com/roboticlib/libdrv-v1-0"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "rc-2005",
+    "title": "MP5048 电源保护模块",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电源"
+    ],
+    "summary": "MP5048 电源保护。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/2005",
+    "links": [
+      {
+        "label": "MP5048 电源保护模块",
+        "url": "https://oshwhub.com/roboticlib/mp5048-mo-kuai"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "rc-2027",
+    "title": "MP2980 小电脑供电",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "供电"
+    ],
+    "summary": "MP2980 算力设备供电模块，硬件设计见关联的立创作品。",
+    "url": "https://rcbbs.top/t/topic/2027",
+    "links": [
+      {
+        "label": "MP2980 算力设备电源",
+        "url": "https://oshwhub.com/roboticlib/dian-nao-gong-dian"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "rc-2032",
+    "title": "立方分电板 · 设计说明",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "分电"
+    ],
+    "summary": "立方分电板。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/2032",
+    "links": [
+      {
+        "label": "立方分电板",
+        "url": "https://oshwhub.com/qingmeijiupiao/li-fang-fen-dian-ban"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-2031",
+    "title": "无线开关功率计 Pro",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "功率"
+    ],
+    "summary": "无线开关功率计 Pro。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/2031",
+    "links": [
+      {
+        "label": "无线开关功率计 Pro",
+        "url": "https://oshwhub.com/qingmeijiupiao/wu-xian-kai-guan-gong-lv-ji-v6"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-1640",
+    "title": "无线急停功率计",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "功率",
+      "急停"
+    ],
+    "summary": "无线急停功率计。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/1640",
+    "links": [
+      {
+        "label": "无线开关功率计",
+        "url": "https://oshwhub.com/qingmeijiupiao/wireless-switching-power-meter"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-1830",
+    "title": "遥控器预览版",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "遥控"
+    ],
+    "summary": "遥控器预览版，注意原帖列出的已知问题。",
+    "url": "https://rcbbs.top/t/topic/1830",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-891",
+    "title": "视觉组串口通信教程",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": 2023,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "视觉",
+      "通信",
+      "串口",
+      "教程"
+    ],
+    "summary": "夏令营串口通信。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/891",
+    "links": [
+      {
+        "label": "串口库",
+        "url": "https://github.com/UESTC-LIMITI-VISION/Uart_Library"
+      }
+    ],
+    "aliases": [
+      "电科",
+      "UESTC"
+    ]
+  },
+  {
+    "id": "rc-956",
+    "title": "机械组标准模型库 V4",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "机械组标准模型库 V4，两个分享源。",
+    "url": "https://rcbbs.top/t/topic/956",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-3919",
+    "title": "焊件铝管库",
+    "school": "华中科技大学",
+    "team": "",
+    "year": 2026,
+    "track": "通用",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "机械组焊件铝管库。",
+    "url": "https://rcbbs.top/t/topic/3919",
+    "links": [],
+    "aliases": [
+      "华科",
+      "HUST",
+      "华中科大"
+    ]
+  },
+  {
+    "id": "rc-4093",
+    "title": "舵轮、扩展板与开发资料合集",
+    "school": "常州工学院",
+    "team": "NEC",
+    "year": null,
+    "track": "通用",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "舵轮",
+      "扩展板"
+    ],
+    "summary": "项目合集，先在页内搜舵轮、ROS 扩展板。",
+    "url": "https://rcbbs.top/t/topic/4093",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-3979",
+    "title": "ROBOBOX 联调与数据分析",
+    "school": "社区作者",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "整车"
+    ],
+    "summary": "ROBOBOX 联调沙盒演示，非整车代码。",
+    "url": "https://rcbbs.top/t/topic/3979",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "hw-2",
+    "title": "F407 主控扩展板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "主控",
+      "扩展板",
+      "F407"
+    ],
+    "summary": "RobotIC 发布的常备 F407 主控扩展板。",
+    "url": "https://oshwhub.com/roboticlib/robocon-chang-bei-zhu-kong-kuo-zhan-ban",
+    "links": [
+      {
+        "label": "H723 主控扩展板",
+        "url": "https://oshwhub.com/roboticlib/rc-zhu-kong-kuo-zhan-h723zgt6"
+      },
+      {
+        "label": "PWM 信号光耦隔离",
+        "url": "https://oshwhub.com/roboticlib/2025rc-guang-ou-ge-li-pwm"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-21",
+    "title": "LIBDRV 无刷电机驱动板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电机",
+      "驱动"
+    ],
+    "summary": "RobotIC 发布的LIBDRV 无刷电机驱动。",
+    "url": "https://oshwhub.com/roboticlib/libdrv-v1-0",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/2067"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-24",
+    "title": "MP2980 算力设备电源",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电源",
+      "供电"
+    ],
+    "summary": "RobotIC 发布的MP2980 算力设备供电。",
+    "url": "https://oshwhub.com/roboticlib/dian-nao-gong-dian",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/2027"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-30",
+    "title": "MP5048 电源保护模块",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电源"
+    ],
+    "summary": "RobotIC 发布的MP5048 电源保护。",
+    "url": "https://oshwhub.com/roboticlib/mp5048-mo-kuai",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/2005"
+      },
+      {
+        "label": "无缝换电分电板",
+        "url": "https://oshwhub.com/roboticlib/wu-feng-huan-dian-fen-dian-ban"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-29",
+    "title": "无缝换电分电板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "分电",
+      "换电"
+    ],
+    "summary": "RobotIC 发布的无缝换电分电板。",
+    "url": "https://oshwhub.com/roboticlib/wu-feng-huan-dian-fen-dian-ban",
+    "links": [
+      {
+        "label": "发布帖",
+        "url": "https://bbs.robomaster.com/article/812411"
+      },
+      {
+        "label": "MP5048 电源保护模块",
+        "url": "https://oshwhub.com/roboticlib/mp5048-mo-kuai"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-17",
+    "title": "H723 主控板 V1",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "主控",
+      "H7"
+    ],
+    "summary": "H723 主控板第一版，分版本核引脚。",
+    "url": "https://oshwhub.com/ericyuhaotong/project_znthklvt",
+    "links": [
+      {
+        "label": "双车 H723 主控板 V2",
+        "url": "https://oshwhub.com/ericyuhaotong/project_czxokunj"
+      }
+    ],
+    "aliases": [
+      "中北",
+      "ericyuhaotong"
+    ]
+  },
+  {
+    "id": "hw-15",
+    "title": "DT35 测距与 IO-Link 扩展板",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "扩展板",
+      "IO-Link",
+      "DT35"
+    ],
+    "summary": "DT35 测距与 IO-Link 主站扩展板。",
+    "url": "https://oshwhub.com/ericyuhaotong/project_leseyekn",
+    "links": [],
+    "aliases": [
+      "中北",
+      "ericyuhaotong"
+    ]
+  },
+  {
+    "id": "hw-9",
+    "title": "电感编码器与舵向控制器",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "编码器"
+    ],
+    "summary": "基于电感式编码器的舵向控制器。",
+    "url": "https://oshwhub.com/ericyuhaotong/project_lbifzbtm",
+    "links": [],
+    "aliases": [
+      "中北",
+      "ericyuhaotong"
+    ]
+  },
+  {
+    "id": "hw-16",
+    "title": "FOC 电调与固件",
+    "school": "中北大学",
+    "team": "",
+    "year": 2026,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "FOC"
+    ],
+    "summary": "FOC 电调与固件线索。",
+    "url": "https://oshwhub.com/ericyuhaotong/project_rxoddcqz",
+    "links": [],
+    "aliases": [
+      "中北",
+      "ericyuhaotong"
+    ]
+  },
+  {
+    "id": "hw-18",
+    "title": "尖峰吸收与无缝换电",
+    "school": "中北大学",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "换电"
+    ],
+    "summary": "尖峰吸收、无缝换电与电子开关。",
+    "url": "https://oshwhub.com/ericyuhaotong/project_fcnnonjm",
+    "links": [],
+    "aliases": [
+      "中北",
+      "ericyuhaotong"
+    ]
+  },
+  {
+    "id": "hw-25",
+    "title": "ESP32 主控套件",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "主控",
+      "ESP32"
+    ],
+    "summary": "HXC 发布的ESP32 主控套件。",
+    "url": "https://oshwhub.com/qingmeijiupiao/esp32robo",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/322"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "qingmeijiupiao"
+    ]
+  },
+  {
+    "id": "hw-20",
+    "title": "立方分电板",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "分电"
+    ],
+    "summary": "HXC 发布的立方分电板。",
+    "url": "https://oshwhub.com/qingmeijiupiao/li-fang-fen-dian-ban",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/2032"
+      },
+      {
+        "label": "无线开关功率计 Pro",
+        "url": "https://oshwhub.com/qingmeijiupiao/wu-xian-kai-guan-gong-lv-ji-v6"
+      },
+      {
+        "label": "无线开关功率计",
+        "url": "https://oshwhub.com/qingmeijiupiao/wireless-switching-power-meter"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "qingmeijiupiao"
+    ]
+  },
+  {
+    "id": "hw-22",
+    "title": "无线开关功率计 Pro",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "功率"
+    ],
+    "summary": "HXC 发布的无线开关功率计 Pro。",
+    "url": "https://oshwhub.com/qingmeijiupiao/wu-xian-kai-guan-gong-lv-ji-v6",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/2031"
+      },
+      {
+        "label": "立方分电板",
+        "url": "https://oshwhub.com/qingmeijiupiao/li-fang-fen-dian-ban"
+      },
+      {
+        "label": "无线开关功率计",
+        "url": "https://oshwhub.com/qingmeijiupiao/wireless-switching-power-meter"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "qingmeijiupiao"
+    ]
+  },
+  {
+    "id": "hw-26",
+    "title": "无线开关功率计",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "功率"
+    ],
+    "summary": "HXC 发布的无线开关功率计。",
+    "url": "https://oshwhub.com/qingmeijiupiao/wireless-switching-power-meter",
+    "links": [
+      {
+        "label": "原帖",
+        "url": "https://rcbbs.top/t/topic/1640"
+      },
+      {
+        "label": "立方分电板",
+        "url": "https://oshwhub.com/qingmeijiupiao/li-fang-fen-dian-ban"
+      },
+      {
+        "label": "无线开关功率计 Pro",
+        "url": "https://oshwhub.com/qingmeijiupiao/wu-xian-kai-guan-gong-lv-ji-v6"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT",
+      "qingmeijiupiao"
+    ]
+  },
+  {
+    "id": "hw-1",
+    "title": "主赛、排球与四足自制板",
+    "school": "广白",
+    "team": "",
+    "year": 2026,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "四足",
+      "排球"
+    ],
+    "summary": "主赛、排球与四足自制板合集。",
+    "url": "https://oshwhub.com/i-havent-thought-about-it-for-th/project_otiaiqxg",
+    "links": [],
+    "aliases": [
+      "i-havent-thought-about-it-for-th"
+    ]
+  },
+  {
+    "id": "hw-4",
+    "title": "MP2980 算力设备供电",
+    "school": "linxiwei",
+    "team": "",
+    "year": null,
+    "track": "通用",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "供电"
+    ],
+    "summary": "MP2980 算力设备供电。",
+    "url": "https://oshwhub.com/linxiwei/project_kljzddrv",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gitee-7",
+    "title": "ESP32 串口屏遥控器",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控",
+      "串口",
+      "ESP32"
+    ],
+    "summary": "ESP32、nRF 与串口屏遥控器。",
+    "url": "https://gitee.com/gxu-robotz-rc/Serialscreen_Controller",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-8",
+    "title": "串口遥控网页调试",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控",
+      "串口",
+      "调试"
+    ],
+    "summary": "ROBOTZ 发布的串口遥控网页调试，可在 Gitee 项目 Serial_control 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/Serial_control",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-10",
+    "title": "nRF 通用遥控器",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控"
+    ],
+    "summary": "ROBOTZ 发布的nRF 通用遥控器，可在 Gitee 项目 nrf-universal-remote-control 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/nrf-universal-remote-control",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-14",
+    "title": "Xbox 与 ESP32 控制",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "通用",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "ESP32"
+    ],
+    "summary": "ROBOTZ 发布的Xbox 与 ESP32 控制，可在 Gitee 项目 xbox_-esp32 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/xbox_-esp32",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-3",
+    "title": "CAN 编号示例",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "通用",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "CAN"
+    ],
+    "summary": "ROBOTZ 发布的CAN 编号示例，可在 Gitee 项目 can-number-teaching 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/can-number-teaching",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  }
+]

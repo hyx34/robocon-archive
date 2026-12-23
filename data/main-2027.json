@@ -1,0 +1,593 @@
+[
+  {
+    "id": "gh-r90",
+    "title": "上位机与激光雷达数据流",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "激光",
+      "雷达",
+      "上位机",
+      "MID-360"
+    ],
+    "summary": "上位机，Mid360、犀牛派与数据流。",
+    "url": "https://github.com/JNUSSR/2027_Host_Computer",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r91",
+    "title": "舵轮底盘与分控接口",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮",
+      "底盘",
+      "分控"
+    ],
+    "summary": "舵轮底盘，DM-MC02 与硬件接口。",
+    "url": "https://github.com/JNUSSR/2027_Swerve_Chassis",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r232",
+    "title": "Gazebo 场地仿真",
+    "school": "深圳职业技术大学",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "Gazebo 场地仿真。说明页可查先看懂工程、启动参数。",
+    "url": "https://github.com/walunt5/r2027_gazebo_model_copy",
+    "links": [],
+    "aliases": [
+      "深职大",
+      "SZPU",
+      "深职院",
+      "walunt5"
+    ]
+  },
+  {
+    "id": "gh-r183",
+    "title": "女娲补天场地仿真",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "Nuwa 场地和 Gazebo 仿真环境，场地版本需与当季规则核对。",
+    "url": "https://github.com/SCUT-RobotIC/gazebo_nuwa",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r161",
+    "title": "舵轮分控板驱动",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮",
+      "分控",
+      "驱动"
+    ],
+    "summary": "舵轮分控板驱动。说明页可查硬件连接、模块文档。",
+    "url": "https://github.com/njustup70/SteeringWheelDriver",
+    "links": [
+      {
+        "label": "舵轮控制程序",
+        "url": "https://github.com/njustup70/SteeringWheelUP70"
+      }
+    ],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r86",
+    "title": "主赛场地仿真",
+    "school": "南华大学",
+    "team": "衡山Π",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "主赛场地模型。说明页可查Gazebo 仿真。",
+    "url": "https://github.com/jimi4-lei/gazebo_models",
+    "links": [],
+    "aliases": [
+      "南华",
+      "jimi4-lei"
+    ]
+  },
+  {
+    "id": "gh-r141",
+    "title": "R2 测试工程",
+    "school": "东北大学",
+    "team": "ACTION",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "R2 测试仓。可从 Core、User_Ctrl 查起。",
+    "url": "https://github.com/NEUACTION/2027_RC_TEST_r2",
+    "links": [],
+    "aliases": [
+      "NEU",
+      "NEUACTION"
+    ]
+  },
+  {
+    "id": "gh-i105",
+    "title": "Gazebo 导航与重定位实验",
+    "school": "香港理工大学",
+    "team": "PolyU",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "定位",
+      "导航",
+      "Gazebo"
+    ],
+    "summary": "导航实验，Gazebo 地图与重定位。",
+    "url": "https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab",
+    "links": [],
+    "aliases": [
+      "港理工",
+      "PolyU-FENG-AI-Robotics-Club"
+    ]
+  },
+  {
+    "id": "gh-p86",
+    "title": "导航仿真与雷达接口",
+    "school": "四川大学",
+    "team": "穿山甲",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "场地",
+      "导航",
+      "仿真"
+    ],
+    "summary": "导航、仿真及雷达接口。说明页可查查看 V3 场地与 BR／TR、常用入口。",
+    "url": "https://github.com/mfollowj/27RC_Nav",
+    "links": [],
+    "aliases": [
+      "川大",
+      "SCU",
+      "mfollowj"
+    ]
+  },
+  {
+    "id": "gh-p120",
+    "title": "BR 与 TR 双机策略仿真",
+    "school": "rockeyleo",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR + TR",
+    "tags": [
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "BR 与 TR 的 Gazebo 分工，TR 为脚本角色，非实车。",
+    "url": "https://github.com/rockeyleo/BR-strategy-RL",
+    "links": [
+      {
+        "label": "分层架构",
+        "url": "https://github.com/rockeyleo/BR-strategy-RL#1-%E5%88%86%E5%B1%82%E6%9E%B6%E6%9E%84"
+      },
+      {
+        "label": "接口",
+        "url": "https://github.com/rockeyleo/BR-strategy-RL#5-%E6%8E%A5%E5%8F%A3"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p53",
+    "title": "双机共用上位机算法",
+    "school": "haotongyu38-commits",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR + TR",
+    "tags": [
+      "上位机"
+    ],
+    "summary": "女娲补天双机上位机项目。BR 和 TR 共用算法源码。",
+    "url": "https://github.com/haotongyu38-commits/nvwa",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p17",
+    "title": "TR 搬运车 H723 主控",
+    "school": "Bauhiniaing",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "TR",
+    "tags": [
+      "主控",
+      "H7"
+    ],
+    "summary": "TR 搬运车 H723 工程，按 P1 分支看。",
+    "url": "https://github.com/Bauhiniaing/RC2027-VIC-TR",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p142",
+    "title": "BR 激光雷达与双相机感知",
+    "school": "xinghhe07",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "激光",
+      "雷达",
+      "MID-360"
+    ],
+    "summary": "BR 感知，MID-360、工业相机与深度相机。",
+    "url": "https://github.com/xinghhe07/br_perception",
+    "links": [
+      {
+        "label": "实现状态",
+        "url": "https://github.com/xinghhe07/br_perception#3-%E6%A8%A1%E5%9D%97%E4%B8%8E%E5%AE%9E%E7%8E%B0%E7%8A%B6%E6%80%81"
+      },
+      {
+        "label": "传感器降级",
+        "url": "https://github.com/xinghhe07/br_perception#62-%E4%BC%A0%E6%84%9F%E5%99%A8%E7%BA%A7%E9%99%8D%E7%BA%A7"
+      },
+      {
+        "label": "仿真",
+        "url": "https://github.com/xinghhe07/br_perception#7-%E4%BB%BF%E7%9C%9F%E6%97%A0%E7%A1%AC%E4%BB%B6%E5%BC%80%E5%8F%91"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p48",
+    "title": "相机、IMU 与地图联调",
+    "school": "gracilaria-none",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "导航",
+      "IMU"
+    ],
+    "summary": "相机、IMU 和地图。main 是分支导航，联调看 2204_ws。",
+    "url": "https://github.com/gracilaria-none/rc27-camera",
+    "links": [
+      {
+        "label": "2204_ws 分支",
+        "url": "https://github.com/gracilaria-none/rc27-camera/tree/2204_ws"
+      },
+      {
+        "label": "深度相机接入",
+        "url": "https://github.com/gracilaria-none/rc27-depth-camera"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p49",
+    "title": "深度相机接入",
+    "school": "gracilaria-none",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "深度相机分支目录。说明页可查各交付物的具体效果。",
+    "url": "https://github.com/gracilaria-none/rc27-depth-camera",
+    "links": [
+      {
+        "label": "相机、IMU 与地图联调",
+        "url": "https://github.com/gracilaria-none/rc27-camera"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p115",
+    "title": "BR 自主决策与交接演示",
+    "school": "red-fried-shrimp",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "交接",
+      "决策",
+      "状态机"
+    ],
+    "summary": "BR 决策与交接状态机，考核演示。",
+    "url": "https://github.com/red-fried-shrimp/rc_decision",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p19",
+    "title": "机器人路径规划与仿真",
+    "school": "biasmnn",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "仿真",
+      "路径规划"
+    ],
+    "summary": "路径规划与仿真。说明页可查坐标与导出、地图来源。",
+    "url": "https://github.com/biasmnn/27robocon_path_planner",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p25",
+    "title": "BR 与 TR 声波通信研究",
+    "school": "chenyuZhang0823",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR + TR",
+    "tags": [
+      "通信"
+    ],
+    "summary": "研究两车之间的声波信号与任务协作，比赛通信限制需另查当季规则。",
+    "url": "https://github.com/chenyuZhang0823/work",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p27",
+    "title": "机械臂、底盘与升降控制",
+    "school": "coolcooldiyang",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "底盘",
+      "升降",
+      "机械臂",
+      "接线",
+      "上位机"
+    ],
+    "summary": "机械臂、底盘与升降控制上位机。说明页可查接线和启动、选择角度帧或坐标帧。",
+    "url": "https://github.com/coolcooldiyang/robocon2027-robot-control",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p154",
+    "title": "主赛与农业专项三维演示",
+    "school": "zheng-honghua",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "技术资料"
+    ],
+    "summary": "三维赛题演示，分主赛和农业专项，非规则依据。",
+    "url": "https://github.com/zheng-honghua/RC",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i1",
+    "title": "机构与上下台阶构想",
+    "school": "2003SINGER",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "台阶",
+      "构想"
+    ],
+    "summary": "机构和上下台阶构想，个人思路，未核整机。",
+    "url": "https://github.com/2003SINGER/robocon-2027",
+    "links": [
+      {
+        "label": "上下台阶构想",
+        "url": "https://github.com/2003SINGER/robocon-2027/tree/main/%E7%9B%B8%E5%85%B3%E6%83%B3%E6%B3%95/%E4%B8%8A%E4%B8%8B%E5%8F%B0%E9%98%B6"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-r29",
+    "title": "BR 感知与决策仿真",
+    "school": "Eway-Liu",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "决策",
+      "仿真"
+    ],
+    "summary": "BR 感知与决策仿真，作者注明实拍和实车待验。",
+    "url": "https://github.com/Eway-Liu/WTR27-WorldSense",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r265",
+    "title": "BR 四舵轮建图与导航",
+    "school": "yuyue8725-sys",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "舵轮",
+      "导航",
+      "Gazebo",
+      "Nav2",
+      "SLAM"
+    ],
+    "summary": "BR 四舵轮 Gazebo、SLAM 与 Nav2。",
+    "url": "https://github.com/yuyue8725-sys/br_sim",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r270",
+    "title": "策略模拟器",
+    "school": "Zhuyu0315",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地"
+    ],
+    "summary": "策略模拟器。说明页可查能干什么、场地分区（地图）。",
+    "url": "https://github.com/Zhuyu0315/Robocon2027Simulator",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r176",
+    "title": "BR 在线策略对战与复盘",
+    "school": "Robocon-Algorithm",
+    "team": "",
+    "year": 2027,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "算法"
+    ],
+    "summary": "BR 策略对战与复盘。说明页可查在 Windows 上开始第一局、赛级速度档（baseline）。",
+    "url": "https://github.com/Robocon-Algorithm/cyber-robocon-platform",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gitee-1",
+    "title": "R1 电控工程",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "控制"
+    ],
+    "summary": "ROBOTZ 发布的R1 电控工程，可在 Gitee 项目 2027_r1 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/2027_r1",
+    "links": [
+      {
+        "label": "R2 电控工程",
+        "url": "https://gitee.com/gxu-robotz-rc/2027_-r2"
+      }
+    ],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-2",
+    "title": "R2 电控工程",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2027,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "ROBOTZ 发布的R2 电控工程，可在 Gitee 项目 2027_-r2 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/2027_-r2",
+    "links": [
+      {
+        "label": "R1 电控工程",
+        "url": "https://gitee.com/gxu-robotz-rc/2027_r1"
+      }
+    ],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  }
+]

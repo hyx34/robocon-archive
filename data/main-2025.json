@@ -1,0 +1,717 @@
+[
+  {
+    "id": "gh-r95",
+    "title": "篮球赛雷达与视觉通信",
+    "school": "暨南大学",
+    "team": "SSR",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "篮球",
+      "视觉",
+      "通信"
+    ],
+    "summary": "篮球赛，雷达、视觉与通信。说明页可查代码与注释规范、新成员开发流程。",
+    "url": "https://github.com/JNUSSR/ROBOCON2025",
+    "links": [],
+    "aliases": [
+      "暨大",
+      "JNU",
+      "JNUSSR"
+    ]
+  },
+  {
+    "id": "gh-r177",
+    "title": "R1 电控 · 4340 版本",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "定位"
+    ],
+    "summary": "R1、4340 相关版本，按仓名定位。",
+    "url": "https://github.com/SCUT-RobotIC/2025_R1_4340_available",
+    "links": [
+      {
+        "label": "H723 工程模板",
+        "url": "https://github.com/SCUT-RobotIC/RC2025_H723STD"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r126",
+    "title": "舵轮控制框架",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮"
+    ],
+    "summary": "框架，入口 SWERVE_play。",
+    "url": "https://github.com/liaoyx666/RC2025",
+    "links": [
+      {
+        "label": "R1 与 R3 的 STM32 框架",
+        "url": "https://github.com/gdut-robocon/RC9CPP"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "liaoyx666"
+    ]
+  },
+  {
+    "id": "gh-r38",
+    "title": "R1 与 R3 的 STM32 框架",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1 + R3",
+    "tags": [
+      "STM32"
+    ],
+    "summary": "STM32 通用电控框架，项目描述提及 R1 和 R3。",
+    "url": "https://github.com/gdut-robocon/RC9CPP",
+    "links": [
+      {
+        "label": "舵轮控制框架",
+        "url": "https://github.com/liaoyx666/RC2025"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "gdut-robocon"
+    ]
+  },
+  {
+    "id": "gh-r112",
+    "title": "路径规划与 Gazebo 仿真",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "仿真",
+      "路径规划",
+      "Gazebo"
+    ],
+    "summary": "路径规划与 Gazebo 仿真。仓库名为 rc25_path。",
+    "url": "https://github.com/KetenBieber/rc25_path",
+    "links": [],
+    "aliases": [
+      "广工",
+      "KetenBieber"
+    ]
+  },
+  {
+    "id": "gh-r81",
+    "title": "底盘码盘与陀螺仪定位",
+    "school": "华中科技大学",
+    "team": "HUST",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮",
+      "底盘",
+      "码盘",
+      "陀螺仪",
+      "定位"
+    ],
+    "summary": "基础底盘，码盘与陀螺仪定位，README 指向 TaskChassis.h。不能据此认定为完整四舵轮实车。",
+    "url": "https://github.com/HUSTROBOCON/project_chassis_v1",
+    "links": [
+      {
+        "label": "飞身上篮 · 整车交流模型",
+        "url": "https://rcbbs.top/t/topic/3240"
+      }
+    ],
+    "aliases": [
+      "华科",
+      "华中科大",
+      "HUSTROBOCON"
+    ]
+  },
+  {
+    "id": "gh-r78",
+    "title": "三关节机械臂动力学仿真",
+    "school": "华中科技大学",
+    "team": "HUST",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "仿真"
+    ],
+    "summary": "三关节机械臂动力学仿真。可从 src 查起。",
+    "url": "https://github.com/HUSTROBOCON/experiment_Armkinematics",
+    "links": [
+      {
+        "label": "飞身上篮 · 整车交流模型",
+        "url": "https://rcbbs.top/t/topic/3240"
+      }
+    ],
+    "aliases": [
+      "华科",
+      "华中科大",
+      "HUSTROBOCON"
+    ]
+  },
+  {
+    "id": "gh-r162",
+    "title": "舵轮控制程序",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮"
+    ],
+    "summary": "舵轮代码，与 RC 论坛 2538 帖互证。",
+    "url": "https://github.com/njustup70/SteeringWheelUP70",
+    "links": [
+      {
+        "label": "舵轮控制 · 发布说明",
+        "url": "https://rcbbs.top/t/topic/2538"
+      },
+      {
+        "label": "舵轮分控板驱动",
+        "url": "https://github.com/njustup70/SteeringWheelDriver"
+      }
+    ],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r36",
+    "title": "R2 控制程序",
+    "school": "深圳技术大学",
+    "team": "1034",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "R2。可从 Core 查起。",
+    "url": "https://github.com/Gamesionn/SZTU_Robocon_2025_R2",
+    "links": [],
+    "aliases": [
+      "深技大",
+      "SZTU",
+      "Gamesionn"
+    ]
+  },
+  {
+    "id": "gh-r15",
+    "title": "一队 H723 电控",
+    "school": "成都理工大学",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "H7"
+    ],
+    "summary": "一队 H723 电控。说明页可查项目概述、任务管理。",
+    "url": "https://github.com/CDUT-Robocon/CDUT-Robocon2025_h723",
+    "links": [],
+    "aliases": [
+      "CDUT-Robocon"
+    ]
+  },
+  {
+    "id": "gh-p157",
+    "title": "R1 舵轮固件",
+    "school": "RCEClib",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "舵轮"
+    ],
+    "summary": "25RC R1，舵轮原始仓。可从 Core 查起。",
+    "url": "https://github.com/RCEClib/25RC_R1",
+    "links": [
+      {
+        "label": "R1 剪叉升降与夹爪控制",
+        "url": "https://github.com/zaiyad0/robocon-robot-firmware"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-p171",
+    "title": "R2 机器人控制",
+    "school": "RCEClib",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "25RC R2。可从 Core 查起。",
+    "url": "https://github.com/RCEClib/25RC_R2",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p150",
+    "title": "R1 剪叉升降与夹爪控制",
+    "school": "RCEClib",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "舵轮",
+      "升降",
+      "剪叉",
+      "夹爪",
+      "CAN",
+      "FDCAN"
+    ],
+    "summary": "R1 个人整理版，说明指回 25RC_R1，查剪叉升降、夹爪、舵轮与 FDCAN，和原仓有重合。",
+    "url": "https://github.com/zaiyad0/robocon-robot-firmware",
+    "links": [
+      {
+        "label": "R1 舵轮固件",
+        "url": "https://github.com/RCEClib/25RC_R1"
+      }
+    ],
+    "aliases": [
+      "zaiyad0"
+    ]
+  },
+  {
+    "id": "gh-r74",
+    "title": "Livox 定位",
+    "school": "huang-chenxin",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "定位"
+    ],
+    "summary": "Livox 定位。说明页可查主要功能、定位方案与算法描述。",
+    "url": "https://github.com/huang-chenxin/ws_livox",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r85",
+    "title": "R2 篮筐定位",
+    "school": "Jiang-zhi-he",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "定位"
+    ],
+    "summary": "R2 篮筐定位。可从 src 查起。",
+    "url": "https://github.com/Jiang-zhi-he/location_and_find_basket",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r124",
+    "title": "雷达与 Kinect 调试",
+    "school": "lh62",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "雷达",
+      "调试"
+    ],
+    "summary": "雷达与 Kinect 调试。可从 src、launch.sh 查起。",
+    "url": "https://github.com/lh62/RC2025_lidar_kinect_debug",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r31",
+    "title": "篮球裁判计分系统",
+    "school": "finexsf",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "篮球"
+    ],
+    "summary": "篮球裁判计分。可从 src、package-lock.json 查起。",
+    "url": "https://github.com/finexsf/FlyRef",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-3240",
+    "title": "飞身上篮 · 整车交流模型",
+    "school": "华中科技大学",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "整车",
+      "底盘",
+      "机械臂",
+      "仿真"
+    ],
+    "summary": "飞身上篮赛季的机械交流模型。可结合同校的三关节机械臂仿真和基础底盘工程查阅。",
+    "url": "https://rcbbs.top/t/topic/3240",
+    "links": [
+      {
+        "label": "三关节仿真",
+        "url": "https://github.com/HUSTROBOCON/experiment_Armkinematics"
+      },
+      {
+        "label": "基础底盘",
+        "url": "https://github.com/HUSTROBOCON/project_chassis_v1"
+      },
+      {
+        "label": "主赛场地建造模型",
+        "url": "https://github.com/HUSTROBOCON/26ROBOCON_venue"
+      }
+    ],
+    "aliases": [
+      "华科",
+      "HUST",
+      "华中科大"
+    ]
+  },
+  {
+    "id": "rc-2253",
+    "title": "三全向轮底盘与拍球转盘",
+    "school": "佛山大学",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "底盘",
+      "拍球",
+      "云台"
+    ],
+    "summary": "三全向轮、俯仰、拍球转盘及旋转云台。",
+    "url": "https://rcbbs.top/t/topic/2253",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-2538",
+    "title": "舵轮控制 · 发布说明",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "舵轮"
+    ],
+    "summary": "舵轮程序。另见关联项目。",
+    "url": "https://rcbbs.top/t/topic/2538",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/njustup70/SteeringWheelUP70"
+      }
+    ],
+    "aliases": [
+      "南理工",
+      "NJUST"
+    ]
+  },
+  {
+    "id": "rc-1095",
+    "title": "飞身上篮 · 场地图纸预览",
+    "school": "社区作者",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "场地",
+      "图纸"
+    ],
+    "summary": "场地图纸与三维预览。",
+    "url": "https://rcbbs.top/t/topic/1095",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-1752",
+    "title": "篮筐与双车相对定位思路",
+    "school": "社区作者",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "定位"
+    ],
+    "summary": "讨论区 UWB 定位 PDF，按技术资料参考，未证实装车。",
+    "url": "https://rcbbs.top/t/topic/1752",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-1352",
+    "title": "篮球电子计分板",
+    "school": "香港科技大学",
+    "team": "",
+    "year": 2025,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "篮球"
+    ],
+    "summary": "篮球电子计分。",
+    "url": "https://rcbbs.top/t/topic/1352",
+    "links": [],
+    "aliases": [
+      "港科大",
+      "HKUST"
+    ]
+  },
+  {
+    "id": "rc-1740",
+    "title": "篮球场地搭建经验",
+    "school": "河北工程大学",
+    "team": "UPRE",
+    "year": 2025,
+    "track": "主赛",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "篮球",
+      "场地"
+    ],
+    "summary": "场地搭建经验。",
+    "url": "https://rcbbs.top/t/topic/1740",
+    "links": [],
+    "aliases": [
+      "河北工程"
+    ]
+  },
+  {
+    "id": "hw-6",
+    "title": "R2 整车接线与板卡互连",
+    "school": "东莞理工学院",
+    "team": "行者",
+    "year": 2025,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "R2",
+    "tags": [
+      "整车",
+      "接线",
+      "电路"
+    ],
+    "summary": "R2 整车电路，先看各板之间如何连接。",
+    "url": "https://oshwhub.com/nazarite/24-jie-robocon-xing-zhe-ji-qi-ren-shi-yan-shi-r2-zheng-che-dian-lu-she-ji",
+    "links": [],
+    "aliases": [
+      "东莞理工",
+      "DGUT",
+      "nazarite"
+    ]
+  },
+  {
+    "id": "hw-0",
+    "title": "H723 主控扩展板",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2025,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "主控",
+      "扩展板",
+      "H7"
+    ],
+    "summary": "RobotIC 发布的H723 主控扩展。",
+    "url": "https://oshwhub.com/roboticlib/rc-zhu-kong-kuo-zhan-h723zgt6",
+    "links": [
+      {
+        "label": "RobotIC 硬件设计合集",
+        "url": "https://rcbbs.top/t/topic/945"
+      },
+      {
+        "label": "F407 主控扩展板",
+        "url": "https://oshwhub.com/roboticlib/robocon-chang-bei-zhu-kong-kuo-zhan-ban"
+      },
+      {
+        "label": "PWM 信号光耦隔离",
+        "url": "https://oshwhub.com/roboticlib/2025rc-guang-ou-ge-li-pwm"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "hw-3",
+    "title": "PWM 信号光耦隔离",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2025,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "PWM"
+    ],
+    "summary": "RobotIC 发布的PWM 信号光耦隔离。",
+    "url": "https://oshwhub.com/roboticlib/2025rc-guang-ou-ge-li-pwm",
+    "links": [
+      {
+        "label": "RobotIC 硬件设计合集",
+        "url": "https://rcbbs.top/t/topic/945"
+      },
+      {
+        "label": "H723 主控扩展板",
+        "url": "https://oshwhub.com/roboticlib/rc-zhu-kong-kuo-zhan-h723zgt6"
+      },
+      {
+        "label": "F407 主控扩展板",
+        "url": "https://oshwhub.com/roboticlib/robocon-chang-bei-zhu-kong-kuo-zhan-ban"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "roboticlib"
+    ]
+  },
+  {
+    "id": "gitee-9",
+    "title": "R1 电控工程",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "控制"
+    ],
+    "summary": "ROBOTZ 发布的R1 电控工程，可在 Gitee 项目 rc2025-r1 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/rc2025-r1",
+    "links": [
+      {
+        "label": "R2 电控工程",
+        "url": "https://gitee.com/gxu-robotz-rc/2025_r2"
+      }
+    ],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-11",
+    "title": "R2 电控工程",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "ROBOTZ 发布的R2 电控工程，可在 Gitee 项目 2025_r2 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/2025_r2",
+    "links": [
+      {
+        "label": "R2 电控 C++ 版本",
+        "url": "https://gitee.com/gxu-robotz-rc/2025_r2_cpp"
+      },
+      {
+        "label": "R1 电控工程",
+        "url": "https://gitee.com/gxu-robotz-rc/rc2025-r1"
+      }
+    ],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  },
+  {
+    "id": "gitee-13",
+    "title": "R2 电控 C++ 版本",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2025,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "C++"
+    ],
+    "summary": "ROBOTZ 发布的R2 电控 C++ 版本，可在 Gitee 项目 2025_r2_cpp 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/2025_r2_cpp",
+    "links": [
+      {
+        "label": "R2 电控工程",
+        "url": "https://gitee.com/gxu-robotz-rc/2025_r2"
+      }
+    ],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  }
+]

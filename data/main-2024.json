@@ -1,0 +1,916 @@
+[
+  {
+    "id": "gh-r205",
+    "title": "R1 整车控制 V2",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "整车"
+    ],
+    "summary": "R1 第二版，对照 RC 论坛 615。",
+    "url": "https://github.com/SCUT-RobotIC/Robocon2024-R1-V2",
+    "links": [
+      {
+        "label": "颗粒归仓 · 机械结构与总装",
+        "url": "https://rcbbs.top/t/topic/615"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r206",
+    "title": "R2 整车控制",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "整车"
+    ],
+    "summary": "R2，对照同年机械帖。可从 Core、USER 查起。",
+    "url": "https://github.com/SCUT-RobotIC/Robocon2024-R2",
+    "links": [
+      {
+        "label": "颗粒归仓 · 机械结构与总装",
+        "url": "https://rcbbs.top/t/topic/615"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r181",
+    "title": "场地定位",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "陀螺仪",
+      "场地",
+      "定位"
+    ],
+    "summary": "场地定位。说明页可查编码轮+陀螺仪、编码轮相关参数。",
+    "url": "https://github.com/SCUT-RobotIC/Chassis-positioning",
+    "links": [
+      {
+        "label": "颗粒归仓 · 机械结构与总装",
+        "url": "https://rcbbs.top/t/topic/615"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-r174",
+    "title": "整车控制程序",
+    "school": "广东工业大学",
+    "team": "GDUT",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "整车"
+    ],
+    "summary": "整车代码，机械另见 1119 帖。",
+    "url": "https://github.com/RaySHAOWEI/Robocon2024",
+    "links": [
+      {
+        "label": "颗粒归仓 · 主赛图纸",
+        "url": "https://rcbbs.top/t/topic/1119"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "RaySHAOWEI"
+    ]
+  },
+  {
+    "id": "gh-r158",
+    "title": "R2 控制程序",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "R2 代码。说明页可查代码优势、先进的编码方式。",
+    "url": "https://github.com/njustup70/NJUST_UP70_R2_2024",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r159",
+    "title": "R1 控制程序",
+    "school": "南京理工大学",
+    "team": "UP70",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "BSP"
+    ],
+    "summary": "R1 代码。可从 BSP、Src 查起。",
+    "url": "https://github.com/njustup70/RC2024_R1",
+    "links": [],
+    "aliases": [
+      "南理工",
+      "NJUST",
+      "njustup70"
+    ]
+  },
+  {
+    "id": "gh-r120",
+    "title": "R1 软硬件与调试资料",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "综合",
+    "robot": "R1",
+    "tags": [
+      "底盘",
+      "编码器",
+      "激光",
+      "雷达",
+      "调试"
+    ],
+    "summary": "R1，硬件、软件、文档、视频和图片分目录，可找底盘、编码器与激光雷达。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2024-R1",
+    "links": [
+      {
+        "label": "R1 主赛机械资料",
+        "url": "https://rcbbs.top/t/topic/1242"
+      },
+      {
+        "label": "2.4G 遥控方案",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-2.4GRC"
+      },
+      {
+        "label": "磁编码器与全向轮码盘定位",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-PPS"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r119",
+    "title": "磁编码器与全向轮码盘定位",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "编码器",
+      "码盘",
+      "定位"
+    ],
+    "summary": "磁编码器与全向轮码盘定位，查硬件目录。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2024-PPS",
+    "links": [
+      {
+        "label": "R1 主赛机械资料",
+        "url": "https://rcbbs.top/t/topic/1242"
+      },
+      {
+        "label": "2.4G 遥控方案",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-2.4GRC"
+      },
+      {
+        "label": "R1 软硬件与调试资料",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-R1"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r117",
+    "title": "2.4G 遥控方案",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "遥控"
+    ],
+    "summary": "遥控方案。可从 CORE、USER 查起。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2024-2.4GRC",
+    "links": [
+      {
+        "label": "磁编码器与全向轮码盘定位",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-PPS"
+      },
+      {
+        "label": "R1 软硬件与调试资料",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-R1"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r57",
+    "title": "R2 自动机器人",
+    "school": "青岛理工大学",
+    "team": "沧溟",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "R2 自动机器人，配机械帖 1584。",
+    "url": "https://github.com/goldenfishs/Robocon2024_R2",
+    "links": [
+      {
+        "label": "颗粒归仓 · 主赛机械图纸",
+        "url": "https://rcbbs.top/t/topic/1584"
+      }
+    ],
+    "aliases": [
+      "goldenfishs"
+    ]
+  },
+  {
+    "id": "gh-r243",
+    "title": "主赛视觉程序",
+    "school": "西安交通大学",
+    "team": "XJTU",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉"
+    ],
+    "summary": "视觉。说明页可查主要文件夹功能。",
+    "url": "https://github.com/XJRCAdmin/2024XJTU-ROBOCON-vision",
+    "links": [],
+    "aliases": [
+      "西交",
+      "XJRCAdmin"
+    ]
+  },
+  {
+    "id": "gh-r223",
+    "title": "颗粒归仓视觉工程",
+    "school": "西安交通大学",
+    "team": "XJTU",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉"
+    ],
+    "summary": "颗粒归仓项目。说明页可查主要文件夹功能。",
+    "url": "https://github.com/user-xixiboliya/2024ROBOCON-23th-vision",
+    "links": [],
+    "aliases": [
+      "西交",
+      "user-xixiboliya"
+    ]
+  },
+  {
+    "id": "gh-p148",
+    "title": "双车底盘、场地与机械图纸",
+    "school": "华东理工大学",
+    "team": "无贰",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1 + R2",
+    "tags": [
+      "底盘",
+      "场地",
+      "图纸"
+    ],
+    "summary": "分别查看 Robot1、Robot2 底盘，另有场地与 Documents 目录。",
+    "url": "https://github.com/YiyuanYing/ECUST-ROBOCON-2024-mech",
+    "links": [
+      {
+        "label": "Robot1",
+        "url": "https://github.com/YiyuanYing/ECUST-ROBOCON-2024-mech/tree/main/Robot1"
+      },
+      {
+        "label": "Robot2",
+        "url": "https://github.com/YiyuanYing/ECUST-ROBOCON-2024-mech/tree/main/Robot2"
+      }
+    ],
+    "aliases": [
+      "华理",
+      "ECUST",
+      "無貳",
+      "YiyuanYing"
+    ]
+  },
+  {
+    "id": "gh-i137",
+    "title": "R1 双夹爪取苗与舵机板",
+    "school": "哈尔滨工业大学（深圳）",
+    "team": "南工问天",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "双夹爪",
+      "取苗",
+      "夹爪",
+      "放苗",
+      "取球",
+      "主控"
+    ],
+    "summary": "R1 主控与舵机板，双夹爪取放苗、存苗、取球，查机械部分简介。",
+    "url": "https://github.com/SSC202/WTR_R1_V3",
+    "links": [],
+    "aliases": [
+      "哈工深",
+      "HITSZ",
+      "南工问天 WTR",
+      "WTR",
+      "哈工大深圳",
+      "SSC202"
+    ]
+  },
+  {
+    "id": "gh-i8",
+    "title": "主赛视觉项目",
+    "school": "北京科技大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "传感器",
+      "视觉"
+    ],
+    "summary": "视觉。说明页可查北京科技大学 MEI 竞技机器人团队、传感器组 R2摄像头工程源码。",
+    "url": "https://github.com/alexmercer37/beike-vision",
+    "links": [],
+    "aliases": [
+      "北科",
+      "USTB",
+      "alexmercer37"
+    ]
+  },
+  {
+    "id": "gh-p39",
+    "title": "R1 机器人项目",
+    "school": "eduhk-robotics-2024",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "综合",
+    "robot": "R1",
+    "tags": [
+      "定位"
+    ],
+    "summary": "R1，按 eduhk 账号名定位，校属待核。",
+    "url": "https://github.com/eduhk-robotics-2024/Robocon2024_R1",
+    "links": [],
+    "aliases": [
+      "EdUHK"
+    ]
+  },
+  {
+    "id": "gh-r167",
+    "title": "深度相机与位姿变换",
+    "school": "pengjiaosu",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "状态机"
+    ],
+    "summary": "深度相机、位姿变换与状态机。仓库名为 robocon2024。",
+    "url": "https://github.com/pengjiaosu/robocon2024",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-615",
+    "title": "颗粒归仓 · 机械结构与总装",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "整车",
+      "图纸",
+      "SolidWorks",
+      "定位"
+    ],
+    "summary": "颗粒归仓机械资料。作者标注 SolidWorks 2022，同校另有双车控制和定位代码。",
+    "url": "https://rcbbs.top/t/topic/615",
+    "links": [
+      {
+        "label": "R1",
+        "url": "https://github.com/SCUT-RobotIC/Robocon2024-R1-V2"
+      },
+      {
+        "label": "R2",
+        "url": "https://github.com/SCUT-RobotIC/Robocon2024-R2"
+      },
+      {
+        "label": "定位",
+        "url": "https://github.com/SCUT-RobotIC/Chassis-positioning"
+      }
+    ],
+    "aliases": [
+      "华工",
+      "SCUT"
+    ]
+  },
+  {
+    "id": "rc-1119",
+    "title": "颗粒归仓 · 主赛图纸",
+    "school": "广东工业大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "颗粒归仓主赛图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1119",
+    "links": [
+      {
+        "label": "整车仓",
+        "url": "https://github.com/RaySHAOWEI/Robocon2024"
+      }
+    ],
+    "aliases": [
+      "广工",
+      "GDUT"
+    ]
+  },
+  {
+    "id": "rc-852",
+    "title": "取放苗、收发球与机械臂交接",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1 + R2",
+    "tags": [
+      "取苗",
+      "机械臂",
+      "交接",
+      "STEP",
+      "底盘",
+      "发球"
+    ],
+    "summary": "R1 负责取放苗与收发球，R2 部分可查机械臂与交接方案。原帖提供 STEP 资料，另有底盘主控设计。",
+    "url": "https://rcbbs.top/t/topic/852",
+    "links": [
+      {
+        "label": "R1 主控",
+        "url": "https://rcbbs.top/t/topic/949"
+      }
+    ],
+    "aliases": [
+      "电科",
+      "UESTC"
+    ]
+  },
+  {
+    "id": "rc-1242",
+    "title": "R1 主赛机械资料",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "R1 压缩包入口。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1242",
+    "links": [
+      {
+        "label": "相关工程",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-R1"
+      },
+      {
+        "label": "码盘",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2024-PPS"
+      },
+      {
+        "label": "R2 机械图纸",
+        "url": "https://rcbbs.top/t/topic/1233"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT"
+    ]
+  },
+  {
+    "id": "rc-1233",
+    "title": "R2 机械图纸",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R2",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "R2 图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1233",
+    "links": [
+      {
+        "label": "R1 主赛机械资料",
+        "url": "https://rcbbs.top/t/topic/1242"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT"
+    ]
+  },
+  {
+    "id": "rc-919",
+    "title": "颗粒归仓 · 双车机械结构",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1 + R2",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "R1、R2 机械。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/919",
+    "links": [
+      {
+        "label": "R1 电控",
+        "url": "https://rcbbs.top/t/topic/322"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-1584",
+    "title": "颗粒归仓 · 主赛机械图纸",
+    "school": "青岛理工大学",
+    "team": "沧溟",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "机械图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1584",
+    "links": [
+      {
+        "label": "R2 控制",
+        "url": "https://github.com/goldenfishs/Robocon2024_R2"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "rc-640",
+    "title": "摩擦轮与双车机械设计",
+    "school": "中国石油大学（北京）",
+    "team": "SPR",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1 + R2",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "机械，另有 R1 摩擦轮和 R2 技术文档。",
+    "url": "https://rcbbs.top/t/topic/640",
+    "links": [],
+    "aliases": [
+      "中石大北京"
+    ]
+  },
+  {
+    "id": "rc-802",
+    "title": "颗粒归仓 · 主赛图纸",
+    "school": "华中科技大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "颗粒归仓图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/802",
+    "links": [],
+    "aliases": [
+      "华科",
+      "HUST",
+      "华中科大"
+    ]
+  },
+  {
+    "id": "rc-1114",
+    "title": "颗粒归仓 · 机械模型",
+    "school": "东莞理工学院",
+    "team": "行者",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "建模",
+      "图纸"
+    ],
+    "summary": "机械建模图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1114",
+    "links": [],
+    "aliases": [
+      "东莞理工",
+      "DGUT"
+    ]
+  },
+  {
+    "id": "rc-1020",
+    "title": "颗粒归仓 · 机械建模",
+    "school": "四川大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "建模"
+    ],
+    "summary": "机械建模。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1020",
+    "links": [],
+    "aliases": [
+      "川大",
+      "SCU"
+    ]
+  },
+  {
+    "id": "rc-585",
+    "title": "颗粒归仓 · 机械图纸",
+    "school": "河北工程大学",
+    "team": "UPRE",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "机械图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/585",
+    "links": [],
+    "aliases": [
+      "河北工程"
+    ]
+  },
+  {
+    "id": "rc-654",
+    "title": "R1 主赛机械结构",
+    "school": "沈阳建筑大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "R1",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "R1 机械。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/654",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-885",
+    "title": "颗粒归仓 · 机械图纸",
+    "school": "西南交通大学",
+    "team": "",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "机械图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/885",
+    "links": [],
+    "aliases": [
+      "西南交大",
+      "SWJTU"
+    ]
+  },
+  {
+    "id": "rc-583",
+    "title": "主赛机械图纸",
+    "school": "太原工业学院",
+    "team": "TITR",
+    "year": 2024,
+    "track": "主赛",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "图纸"
+    ],
+    "summary": "赛季图纸。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/583",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-949",
+    "title": "R1 底盘主控与 IMU 电路",
+    "school": "电子科技大学",
+    "team": "LIMITI",
+    "year": 2024,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "R1",
+    "tags": [
+      "底盘",
+      "主控",
+      "电路",
+      "IMU"
+    ],
+    "summary": "R1 底盘主控，集成 IMU。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/949",
+    "links": [
+      {
+        "label": "取放苗、收发球与机械臂交接",
+        "url": "https://rcbbs.top/t/topic/852"
+      }
+    ],
+    "aliases": [
+      "电科",
+      "UESTC"
+    ]
+  },
+  {
+    "id": "rc-322",
+    "title": "R1 整车电控与 ESP32",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "整车",
+      "电机",
+      "ESP32"
+    ],
+    "summary": "R1 电控，关联 ESP32 板和电机库。",
+    "url": "https://rcbbs.top/t/topic/322",
+    "links": [
+      {
+        "label": "电机",
+        "url": "https://github.com/CQUPTHXC/DJIMotorCtrlESP"
+      },
+      {
+        "label": "颗粒归仓 · 双车机械结构",
+        "url": "https://rcbbs.top/t/topic/919"
+      },
+      {
+        "label": "ESP32 主控套件",
+        "url": "https://oshwhub.com/qingmeijiupiao/esp32robo"
+      }
+    ],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "rc-1277",
+    "title": "主赛视觉数据集",
+    "school": "重庆邮电大学",
+    "team": "HXC",
+    "year": 2024,
+    "track": "主赛",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉",
+      "数据集"
+    ],
+    "summary": "视觉数据集。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1277",
+    "links": [],
+    "aliases": [
+      "重邮",
+      "CQUPT"
+    ]
+  },
+  {
+    "id": "hw-5",
+    "title": "R1 主控、降压与急停电路",
+    "school": "东莞理工学院",
+    "team": "行者",
+    "year": 2024,
+    "track": "主赛",
+    "type": "硬件",
+    "robot": "R1",
+    "tags": [
+      "整车",
+      "主控",
+      "电路",
+      "急停"
+    ],
+    "summary": "第 23 届 R1 整车电路，查主控、降压和急停。",
+    "url": "https://oshwhub.com/nazarite/23-jie-robocon-xing-zhe-r1-zheng-che-dian-lu-she-ji",
+    "links": [],
+    "aliases": [
+      "东莞理工",
+      "DGUT",
+      "nazarite"
+    ]
+  },
+  {
+    "id": "gitee-18",
+    "title": "R2 电控工程",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": 2024,
+    "track": "主赛",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "ROBOTZ 发布的R2 电控工程，可在 Gitee 项目 rc2024-r2 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/rc2024-r2",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  }
+]

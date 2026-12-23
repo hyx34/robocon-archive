@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "gh-r194",
+    "title": "四足机器人",
+    "school": "华南理工大学",
+    "team": "RobotIC",
+    "year": 2024,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "华南理工大学 RobotIC 2024 马术机器人项目，可查看四足运动的贝塞尔曲线和电机控制。",
+    "url": "https://github.com/SCUT-RobotIC/RC2024-THE-DOG",
+    "links": [],
+    "aliases": [
+      "华工",
+      "SCUT",
+      "SCUT-RobotIC"
+    ]
+  },
+  {
+    "id": "gh-i175",
+    "title": "四足定位与重定位",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": 2025,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足",
+      "定位"
+    ],
+    "summary": "四足定位与重定位。仓库名为 quadruped_hurricane2025_relocalization。",
+    "url": "https://github.com/XjuHurricaneQuadVision/quadruped_hurricane2025_relocalization",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XjuHurricaneQuadVision"
+    ]
+  },
+  {
+    "id": "gh-i177",
+    "title": "四足 ROS 2 仿真",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足",
+      "仿真",
+      "ROS 2"
+    ],
+    "summary": "四足 ROS 2 仿真。可从 controllers、libraries 查起。",
+    "url": "https://github.com/XjuHurricaneQuadVision/rc_quadruped_ros2_simulation",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XjuHurricaneQuadVision"
+    ]
+  },
+  {
+    "id": "gh-r255",
+    "title": "四足视觉历史版本",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足",
+      "视觉"
+    ],
+    "summary": "四足视觉历史版本。仓库名为 quadruped_cv_history。",
+    "url": "https://github.com/XjuHurricaneQuadVision/quadruped_cv_history",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XjuHurricaneQuadVision"
+    ]
+  },
+  {
+    "id": "gh-r256",
+    "title": "四足导航与 Nav2",
+    "school": "新疆大学",
+    "team": "飓风",
+    "year": 2025,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足",
+      "导航",
+      "Nav2"
+    ],
+    "summary": "四足导航 Nav2。仓库名为 quadruped_hurricane2025_nav2。",
+    "url": "https://github.com/XjuHurricaneQuadVision/quadruped_hurricane2025_nav2",
+    "links": [],
+    "aliases": [
+      "新大",
+      "XJU",
+      "XjuHurricaneQuadVision"
+    ]
+  },
+  {
+    "id": "gh-r28",
+    "title": "排球机械臂控制",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2025,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "排球"
+    ],
+    "summary": "排球机械臂电控算法。说明页可查功能综述、代码解析。",
+    "url": "https://github.com/Enecell/CURC-Robocon2025-Volleyball_MTI",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Enecell"
+    ]
+  },
+  {
+    "id": "gh-r121",
+    "title": "12 自由度串联四足图纸",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2025,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "四足",
+      "图纸"
+    ],
+    "summary": "串联四足的 12 自由度结构图纸。按项目标题归入 2025 赛季，仓内目录名含 2024，查阅时留意版本。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2025-12-DOF-serial",
+    "links": [
+      {
+        "label": "8 自由度串联四足图纸",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2025-8-DOF-serial"
+      },
+      {
+        "label": "机械结构目录",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2025-12-DOF-serial/tree/main/2024%E7%A6%8F%E5%BB%BA%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A612%E8%87%AA%E7%94%B1%E5%BA%A6%E4%B8%B2%E8%81%94%E6%9C%BA%E6%A2%B0/%E5%B8%A6%E8%BD%AE%E9%A9%AC%20%E4%BA%8C%E4%BB%A3"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r122",
+    "title": "8 自由度串联四足图纸",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2025,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "四足",
+      "图纸"
+    ],
+    "summary": "串联四足的 8 自由度结构图纸。按项目标题归入 2025 赛季，仓内目录名含 2024，查阅时留意版本。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2025-8-DOF-serial",
+    "links": [
+      {
+        "label": "12 自由度串联四足图纸",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2025-12-DOF-serial"
+      },
+      {
+        "label": "机械结构目录",
+        "url": "https://github.com/Lain-Ego0/ROBOCON2025-8-DOF-serial/tree/main/2024%E7%A6%8F%E5%BB%BA%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-8%E8%87%AA%E7%94%B1%E5%BA%A6%E4%B8%B2%E8%81%94%E6%9C%BA%E6%A2%B0/2.0%208%E8%87%AA%E7%94%B1%E5%BA%A6%E9%A9%AC"
+      }
+    ],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r118",
+    "title": "M3508 四足机器人",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2024,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "四足",
+      "3508"
+    ],
+    "summary": "M3508 四足。仓库名为 ROBOCON2024-3508DOG。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON2024-3508DOG",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r116",
+    "title": "足式机器人仿真",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": 2027,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式",
+      "仿真"
+    ],
+    "summary": "足式机器人仿真。可从 docs/media、scripts 查起。",
+    "url": "https://github.com/Lain-Ego0/ROBOCON-Legged-Map",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT",
+      "Lain-Ego0"
+    ]
+  },
+  {
+    "id": "gh-r62",
+    "title": "四足实机部署",
+    "school": "桂林航天工业学院",
+    "team": "漓光",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "四足实机迁移。说明页可查这是什么、快速开始。",
+    "url": "https://github.com/heartpain-kong/HIMLoco_LGDog",
+    "links": [],
+    "aliases": [
+      "heartpain-kong"
+    ]
+  },
+  {
+    "id": "gh-r64",
+    "title": "四足运动训练",
+    "school": "桂林航天工业学院",
+    "team": "漓光",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "四足训练。说明页可查与官方 MGDP 的差异、快速开始。",
+    "url": "https://github.com/heartpain-kong/mjlab_MGDP",
+    "links": [],
+    "aliases": [
+      "heartpain-kong"
+    ]
+  },
+  {
+    "id": "gh-r225",
+    "title": "串联四足实机部署",
+    "school": "南华大学",
+    "team": "衡山Π",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "串联四足部署。说明页可查总览表、SystemMonitor 设计要点。",
+    "url": "https://github.com/uwvwko-zzz/himdog",
+    "links": [
+      {
+        "label": "四足机器人训练",
+        "url": "https://github.com/uwvwko-zzz/uw-himloco"
+      }
+    ],
+    "aliases": [
+      "南华",
+      "uwvwko-zzz"
+    ]
+  },
+  {
+    "id": "gh-r227",
+    "title": "四足机器人训练",
+    "school": "南华大学",
+    "team": "衡山Π",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "四足训练。说明页可查支持的机器人、键盘控制（plane_pt.py）。",
+    "url": "https://github.com/uwvwko-zzz/uw-himloco",
+    "links": [
+      {
+        "label": "串联四足实机部署",
+        "url": "https://github.com/uwvwko-zzz/himdog"
+      },
+      {
+        "label": "机器人训练环境",
+        "url": "https://github.com/uwvwko-zzz/uw_rl_mjlab"
+      }
+    ],
+    "aliases": [
+      "南华",
+      "uwvwko-zzz"
+    ]
+  },
+  {
+    "id": "gh-r224",
+    "title": "足式赛场地",
+    "school": "南华大学",
+    "team": "衡山Π",
+    "year": 2027,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式",
+      "场地"
+    ],
+    "summary": "足式场地。说明页可查地图预览、先体验场地。",
+    "url": "https://github.com/uwvwko-zzz/27rc-dog-race",
+    "links": [],
+    "aliases": [
+      "南华",
+      "uwvwko-zzz"
+    ]
+  },
+  {
+    "id": "gh-r142",
+    "title": "排球上下位机",
+    "school": "东北大学",
+    "team": "ACTION",
+    "year": 2027,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "排球",
+      "下位机"
+    ],
+    "summary": "排球上下位机。仓库名为 27volleyballPCandMCU。",
+    "url": "https://github.com/NEUACTION/27volleyballPCandMCU",
+    "links": [
+      {
+        "label": "上位机工程",
+        "url": "https://github.com/beansMilk/NEUQ-Robocon2026-Host-Computer"
+      }
+    ],
+    "aliases": [
+      "NEU",
+      "NEUACTION"
+    ]
+  },
+  {
+    "id": "gh-i165",
+    "title": "排球视觉跟踪",
+    "school": "西安交通大学",
+    "team": "XJTU",
+    "year": 2025,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "排球",
+      "视觉"
+    ],
+    "summary": "排球跟踪。可从 doc、scripts 查起。",
+    "url": "https://github.com/XJRCAdmin/volleyball_prediction",
+    "links": [],
+    "aliases": [
+      "西交",
+      "XJRCAdmin"
+    ]
+  },
+  {
+    "id": "gh-r139",
+    "title": "四足实机底层控制",
+    "school": "西安交通大学",
+    "team": "XJTU",
+    "year": null,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "四足",
+      "IMU"
+    ],
+    "summary": "四足实机底层。可从 doc/IMU5136NAA 查起。",
+    "url": "https://github.com/N-W-wolf/real_robot_black-W",
+    "links": [],
+    "aliases": [
+      "西交",
+      "N-W-wolf"
+    ]
+  },
+  {
+    "id": "gh-i158",
+    "title": "仿生足式二队项目",
+    "school": "武汉轻工大学",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "足式"
+    ],
+    "summary": "仿生足式二队的项目说明，记录了控制、导航和视觉分工。核验时首页只见说明与配置文件，未见完整图纸。",
+    "url": "https://github.com/WHPU-LAFV/rc2026-legged-team2",
+    "links": [],
+    "aliases": [
+      "武轻工",
+      "WHPU-LAFV"
+    ]
+  },
+  {
+    "id": "gh-r237",
+    "title": "仿生足式一队项目",
+    "school": "武汉轻工大学",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "足式"
+    ],
+    "summary": "仿生足式一队公开的项目。可见控制和视觉目录，说明中列出的机械文件是否齐全待核。",
+    "url": "https://github.com/WHPU-LAFV/rc2026-legged-team1",
+    "links": [],
+    "aliases": [
+      "武轻工",
+      "WHPU-LAFV"
+    ]
+  },
+  {
+    "id": "gh-r213",
+    "title": "足式任务路径规划",
+    "school": "太原工业学院",
+    "team": "TITR",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式",
+      "路径规划"
+    ],
+    "summary": "足式任务路径规划。说明页可查赛事背景、机器背景。",
+    "url": "https://github.com/shutongjinyve/TITR-ROBOCON-RoboLegged-2026-Task_Path_Planning",
+    "links": [
+      {
+        "label": "马术任务与路径规划",
+        "url": "https://bbs.robomaster.com/article/1943034"
+      }
+    ],
+    "aliases": [
+      "shutongjinyve"
+    ]
+  },
+  {
+    "id": "gh-p26",
+    "title": "足式转向、关节与接线",
+    "school": "苏州工学院",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "接线",
+      "足式",
+      "下位机"
+    ],
+    "summary": "足式，查转向、关节和接线。说明页可查快速开始、下位机 Keil 工程。",
+    "url": "https://github.com/Childhood-zml/ROBOCON2026-8009DOG",
+    "links": [],
+    "aliases": [
+      "Childhood-zml"
+    ]
+  },
+  {
+    "id": "gh-r17",
+    "title": "二队足式机器人项目",
+    "school": "苏州工学院",
+    "team": "",
+    "year": 2025,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "足式",
+      "下位机"
+    ],
+    "summary": "二队足式项目整理。说明页可查快速开始、下位机 Keil 工程。",
+    "url": "https://github.com/Childhood-zml/ROBOCON2025-8009DOG",
+    "links": [],
+    "aliases": [
+      "Childhood-zml"
+    ]
+  },
+  {
+    "id": "gh-r219",
+    "title": "足式机器人训练",
+    "school": "福州大学",
+    "team": "浮舟湿地",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式",
+      "马术"
+    ],
+    "summary": "机器马术强化学习运控训练，关联福州大学浮舟湿地实验室的发布说明。",
+    "url": "https://github.com/Taojunfeng123/quadruped_robot_lab",
+    "links": [
+      {
+        "label": "马术四足强化学习",
+        "url": "https://bbs.robomaster.com/article/1938225"
+      }
+    ],
+    "aliases": [
+      "福大",
+      "Taojunfeng123"
+    ]
+  },
+  {
+    "id": "gh-r268",
+    "title": "轮足机器人版本总览",
+    "school": "山东华宇工学院",
+    "team": "HYNova",
+    "year": null,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "轮足",
+      "CAD",
+      "STEP",
+      "传动",
+      "固件"
+    ],
+    "summary": "查看 8 自由度到 16 自由度的迭代。02_mechanical 给出轮足机器人结构、CAD 与 STEP 目录。",
+    "url": "https://github.com/zeitvex/RC_WheelLeg",
+    "links": [
+      {
+        "label": "轮足嵌入式与实机部署",
+        "url": "https://github.com/Dichen33/RC_Legged_Control"
+      },
+      {
+        "label": "轮足训练与仿真",
+        "url": "https://github.com/wusi321/RC_Legged_Training_Simulation"
+      },
+      {
+        "label": "机械总目录",
+        "url": "https://github.com/zeitvex/RC_WheelLeg/tree/main/02_mechanical"
+      },
+      {
+        "label": "STEP 目录",
+        "url": "https://github.com/zeitvex/RC_WheelLeg/tree/main/02_mechanical/STEP"
+      }
+    ],
+    "aliases": [
+      "山东华宇",
+      "zeitvex"
+    ]
+  },
+  {
+    "id": "gh-m44",
+    "title": "轮足嵌入式与实机部署",
+    "school": "山东华宇工学院",
+    "team": "HYNova",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "轮足",
+      "仿真",
+      "ROS 2"
+    ],
+    "summary": "A 板、旧控制、ROS 2 与实机部署分目录。关联 16 自由度轮足机器人训练与仿真项目。",
+    "url": "https://github.com/Dichen33/RC_Legged_Control",
+    "links": [
+      {
+        "label": "轮足嵌入式与关节控制",
+        "url": "https://bbs.robomaster.com/article/1946164"
+      },
+      {
+        "label": "轮足训练与仿真",
+        "url": "https://github.com/wusi321/RC_Legged_Training_Simulation"
+      },
+      {
+        "label": "轮足机器人版本总览",
+        "url": "https://github.com/zeitvex/RC_WheelLeg"
+      }
+    ],
+    "aliases": [
+      "山东华宇",
+      "Dichen33"
+    ]
+  },
+  {
+    "id": "gh-m269",
+    "title": "轮足训练与仿真",
+    "school": "山东华宇工学院",
+    "team": "HYNova",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "轮足",
+      "调试",
+      "仿真",
+      "MuJoCo"
+    ],
+    "summary": "16 自由度轮足机器人的训练、MuJoCo 调试和 Sim2Sim 验证。",
+    "url": "https://github.com/wusi321/RC_Legged_Training_Simulation",
+    "links": [
+      {
+        "label": "轮足强化学习与仿真",
+        "url": "https://bbs.robomaster.com/article/1946179"
+      },
+      {
+        "label": "轮足嵌入式与实机部署",
+        "url": "https://github.com/Dichen33/RC_Legged_Control"
+      },
+      {
+        "label": "轮足机器人版本总览",
+        "url": "https://github.com/zeitvex/RC_WheelLeg"
+      }
+    ],
+    "aliases": [
+      "山东华宇",
+      "wusi321"
+    ]
+  },
+  {
+    "id": "gh-r261",
+    "title": "仿生任务 ROS 工程",
+    "school": "贵州大学",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "仿生任务 ROS。可从 src 查起。",
+    "url": "https://github.com/yibuliangbu88/GZU_robocon2026_ros",
+    "links": [],
+    "aliases": [
+      "yibuliangbu88"
+    ]
+  },
+  {
+    "id": "gh-p87",
+    "title": "排球 R1 气缸击球与全向底盘",
+    "school": "河北科技大学",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "全向轮",
+      "底盘",
+      "气缸",
+      "排球"
+    ],
+    "summary": "排球 R1，三气缸击球与全向底盘。",
+    "url": "https://github.com/MissZHSealnWH/2026Robocon-Volley-R1",
+    "links": [],
+    "aliases": [
+      "河北科大",
+      "MissZHSealnWH"
+    ]
+  },
+  {
+    "id": "gh-p139",
+    "title": "仿生足式挑战赛",
+    "school": "Woh43",
+    "team": "",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式"
+    ],
+    "summary": "同作者仿生足式挑战赛。说明页可查比赛实机视频、架构概览。",
+    "url": "https://github.com/Woh43/ros_ws",
+    "links": [],
+    "aliases": [
+      "NBUT",
+      "宁波工程学院"
+    ]
+  },
+  {
+    "id": "gh-p101",
+    "title": "四足视觉与机械臂",
+    "school": "petershe1by",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "四足",
+      "视觉",
+      "上位机"
+    ],
+    "summary": "四足上位机视觉和机械臂。说明页可查项目概述、硬件平台。",
+    "url": "https://github.com/petershe1by/robocon26_pc",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p23",
+    "title": "排球机械参考与自制模型",
+    "school": "cairuijie-cai",
+    "team": "",
+    "year": null,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "排球",
+      "SolidWorks"
+    ],
+    "summary": "排球训练资料包含其他开源模型、自制模型与物料清单，查阅时区分作者和赛季。",
+    "url": "https://github.com/cairuijie-cai/RC-volleyball",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r240",
+    "title": "排球算法与赛后复盘",
+    "school": "XiaoFeiyu12",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "排球",
+      "上位机"
+    ],
+    "summary": "上位机算法与复盘，见 1939597。",
+    "url": "https://github.com/XiaoFeiyu12/rc2026_volleyball",
+    "links": [
+      {
+        "label": "排球上位机算法复盘",
+        "url": "https://bbs.robomaster.com/article/1939597"
+      },
+      {
+        "label": "排球挑战赛",
+        "url": "https://github.com/Czx666666888888/ROBOCON2026Volleyball"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-r24",
+    "title": "排球挑战赛",
+    "school": "Czx666666888888",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "排球"
+    ],
+    "summary": "排球挑战赛。仓库名为 ROBOCON2026Volleyball。",
+    "url": "https://github.com/Czx666666888888/ROBOCON2026Volleyball",
+    "links": [
+      {
+        "label": "排球算法与赛后复盘",
+        "url": "https://github.com/XiaoFeiyu12/rc2026_volleyball"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-r264",
+    "title": "排球上下位机联动",
+    "school": "yunianxi",
+    "team": "",
+    "year": 2025,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "排球",
+      "下位机",
+      "STM32"
+    ],
+    "summary": "ROS 与 STM32 联动。说明页可查系统架构、数据流。",
+    "url": "https://github.com/yunianxi/volleyball-robot",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r131",
+    "title": "排球全向底盘与回球状态机",
+    "school": "LjiaruiAT",
+    "team": "",
+    "year": null,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "底盘",
+      "排球",
+      "状态机"
+    ],
+    "summary": "三轮全向与回球状态机。说明页可查项目背景、硬件与总线。",
+    "url": "https://github.com/LjiaruiAT/volleyball",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r130",
+    "title": "排球下位机控制",
+    "school": "LjiaruiAT",
+    "team": "",
+    "year": 2027,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "排球",
+      "下位机"
+    ],
+    "summary": "排球下位机。说明页可查技术要点、个人职责。",
+    "url": "https://github.com/LjiaruiAT/volley_2027",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i71",
+    "title": "四足视觉抓取与机械臂",
+    "school": "jirui-tian",
+    "team": "",
+    "year": null,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "抓取",
+      "四足",
+      "视觉"
+    ],
+    "summary": "仿生四足的视觉抓取与机械臂。可从 docs 查起。",
+    "url": "https://github.com/jirui-tian/ROBOCON-B601-Visual-Grasping",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r0",
+    "title": "F407 足式控制",
+    "school": "社区作者",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "足式",
+      "F407"
+    ],
+    "summary": "F407 足式控制。仓库名为 RC_2026_RS2。",
+    "url": "https://github.com/1841400365/RC_2026_RS2",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r4",
+    "title": "马术并联腿四足",
+    "school": "3457109829zzx-svg",
+    "team": "",
+    "year": 2023,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "四足",
+      "马术"
+    ],
+    "summary": "马术并联腿四足。说明页可查演示视频、硬件架构。",
+    "url": "https://github.com/3457109829zzx-svg/QuadrupedRobot",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r11",
+    "title": "马术四足机械结构",
+    "school": "AsterOrbit",
+    "team": "",
+    "year": 2023,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "四足",
+      "SolidWorks",
+      "马术"
+    ],
+    "summary": "马术机械结构 SW2023。仓库名为 2023ROBOCON-----FACRT--。",
+    "url": "https://github.com/AsterOrbit/2023ROBOCON-----FACRT--",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r60",
+    "title": "ROS 2 四足控制",
+    "school": "haozhiqi6",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "四足",
+      "ROS 2"
+    ],
+    "summary": "ROS 2 四足控制。说明页可查功能特性、系统架构。",
+    "url": "https://github.com/haozhiqi6/robocon2026-quadruped-dog",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r171",
+    "title": "机器马术电控",
+    "school": "Prcheems",
+    "team": "",
+    "year": 2024,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "马术"
+    ],
+    "summary": "机器马术电控。仓库名为 Corgi_for_ROBOCON。",
+    "url": "https://github.com/Prcheems/Corgi_for_ROBOCON",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r231",
+    "title": "机器马术备赛资料",
+    "school": "w0z0h",
+    "team": "",
+    "year": null,
+    "track": "专项",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "马术"
+    ],
+    "summary": "马术备赛，描述和仓名年份不一致。可从 Core 查起。",
+    "url": "https://github.com/w0z0h/2023_OLD_horse",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r238",
+    "title": "四足任务赛计算工具",
+    "school": "wwhm-os",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足"
+    ],
+    "summary": "四足任务赛计算工具。说明页可查作用、基本命令。",
+    "url": "https://github.com/wwhm-os/ROBOCON2026_IQtest_calculator",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r263",
+    "title": "足式视觉与机械臂抓取",
+    "school": "young577",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "机械臂",
+      "抓取",
+      "足式",
+      "视觉"
+    ],
+    "summary": "视觉与机械臂抓取。可从 docs、manual 查起。",
+    "url": "https://github.com/young577/25th-robocon-",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r262",
+    "title": "轮足训练实验",
+    "school": "YIZHIXIAOCANGSHU",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "轮足"
+    ],
+    "summary": "轮足训练尝试。可从 configs、docs 查起。",
+    "url": "https://github.com/YIZHIXIAOCANGSHU/RL_B2W_robocon26",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "bbs-1950737",
+    "title": "排球 R1 全向底盘与接发球",
+    "school": "福州大学",
+    "team": "浮舟湿地",
+    "year": null,
+    "track": "专项",
+    "type": "文档",
+    "robot": "R1",
+    "tags": [
+      "全向轮",
+      "底盘",
+      "排球",
+      "发球"
+    ],
+    "summary": "排球 R1 全向底盘与接发球设计报告。",
+    "url": "https://bbs.robomaster.com/article/1950737",
+    "links": [
+      {
+        "label": "排球 R2 机械结构与减速箱",
+        "url": "https://bbs.robomaster.com/article/1942698"
+      }
+    ],
+    "aliases": [
+      "福大"
+    ]
+  },
+  {
+    "id": "bbs-1942698",
+    "title": "排球 R2 机械结构与减速箱",
+    "school": "福州大学",
+    "team": "浮舟湿地",
+    "year": 2026,
+    "track": "专项",
+    "type": "机械",
+    "robot": "R2",
+    "tags": [
+      "减速箱",
+      "排球"
+    ],
+    "summary": "排球 R2 机械结构与减速箱。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1942698",
+    "links": [
+      {
+        "label": "排球 R1 全向底盘与接发球",
+        "url": "https://bbs.robomaster.com/article/1950737"
+      }
+    ],
+    "aliases": [
+      "福大"
+    ]
+  },
+  {
+    "id": "bbs-1948638",
+    "title": "排球双队气路与末端机构",
+    "school": "东北大学秦皇岛分校",
+    "team": "NEUQ",
+    "year": null,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "气路",
+      "气缸",
+      "末端",
+      "排球"
+    ],
+    "summary": "排球一队与二队，气缸、气路和末端。",
+    "url": "https://bbs.robomaster.com/article/1948638",
+    "links": [],
+    "aliases": [
+      "东秦"
+    ]
+  },
+  {
+    "id": "bbs-1939597",
+    "title": "排球上位机算法复盘",
+    "school": "社区作者",
+    "team": "",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "排球",
+      "上位机"
+    ],
+    "summary": "排球上位机复盘，含未完成部分。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1939597",
+    "links": [
+      {
+        "label": "算法",
+        "url": "https://github.com/XiaoFeiyu12/rc2026_volleyball"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "bbs-1938225",
+    "title": "马术四足强化学习",
+    "school": "福州大学",
+    "team": "浮舟湿地",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "四足",
+      "马术"
+    ],
+    "summary": "马术四足训练。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1938225",
+    "links": [
+      {
+        "label": "训练仓",
+        "url": "https://github.com/Taojunfeng123/quadruped_robot_lab"
+      }
+    ],
+    "aliases": [
+      "福大"
+    ]
+  },
+  {
+    "id": "bbs-1946164",
+    "title": "轮足嵌入式与关节控制",
+    "school": "山东华宇工学院",
+    "team": "HYNova",
+    "year": 2026,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "轮足"
+    ],
+    "summary": "轮足嵌入式、关节控制。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1946164",
+    "links": [
+      {
+        "label": "控制仓",
+        "url": "https://github.com/Dichen33/RC_Legged_Control"
+      }
+    ],
+    "aliases": [
+      "山东华宇"
+    ]
+  },
+  {
+    "id": "bbs-1946179",
+    "title": "轮足强化学习与仿真",
+    "school": "山东华宇工学院",
+    "team": "HYNova",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "轮足",
+      "仿真"
+    ],
+    "summary": "轮足强化学习和仿真。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1946179",
+    "links": [
+      {
+        "label": "训练仓",
+        "url": "https://github.com/wusi321/RC_Legged_Training_Simulation"
+      }
+    ],
+    "aliases": [
+      "山东华宇"
+    ]
+  },
+  {
+    "id": "bbs-1943034",
+    "title": "马术任务与路径规划",
+    "school": "太原工业学院",
+    "team": "TITR",
+    "year": 2026,
+    "track": "专项",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "足式",
+      "马术",
+      "路径规划"
+    ],
+    "summary": "足式路径规划。另见关联项目。",
+    "url": "https://bbs.robomaster.com/article/1943034",
+    "links": [
+      {
+        "label": "规划仓",
+        "url": "https://github.com/shutongjinyve/TITR-ROBOCON-RoboLegged-2026-Task_Path_Planning"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "rc-1453",
+    "title": "马术越障场地模型",
+    "school": "合肥工业大学",
+    "team": "",
+    "year": 2025,
+    "track": "专项",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "马术",
+      "场地"
+    ],
+    "summary": "马术越障场地模型。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1453",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "rc-1232",
+    "title": "马术 Python 辅助工具",
+    "school": "福建理工大学",
+    "team": "MTI",
+    "year": null,
+    "track": "专项",
+    "type": "文档",
+    "robot": "",
+    "tags": [
+      "马术"
+    ],
+    "summary": "马术 Python 工具。原帖提供网盘入口。",
+    "url": "https://rcbbs.top/t/topic/1232",
+    "links": [],
+    "aliases": [
+      "福工",
+      "FJUT"
+    ]
+  },
+  {
+    "id": "gitee-0",
+    "title": "27VBL 专项电控",
+    "school": "广西大学",
+    "team": "ROBOTZ",
+    "year": null,
+    "track": "专项",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "专项"
+    ],
+    "summary": "ROBOTZ 发布的27VBL 专项电控，可在 Gitee 项目 27-vbl 查看。工程完整性待核。",
+    "url": "https://gitee.com/gxu-robotz-rc/27-vbl",
+    "links": [],
+    "aliases": [
+      "GXU",
+      "gxu-robotz-rc"
+    ]
+  }
+]

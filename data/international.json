@@ -1,0 +1,1249 @@
+[
+  {
+    "id": "gh-r259",
+    "title": "ABU 场地 Gazebo 仿真",
+    "school": "YaoZA233",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "ABU 场地 Gazebo，国际版本。",
+    "url": "https://github.com/YaoZA233/ABU-Robocon-2027-Gazebo",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i109",
+    "title": "底盘与操作机构装配",
+    "school": "DTU",
+    "team": "Altair",
+    "year": 2025,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "底盘",
+      "篮球",
+      "CAD",
+      "STEP"
+    ],
+    "summary": "篮球机器人 CAD 设计。根目录可定位 Basketball Robot.STEP，适合查底盘和操作机构。",
+    "url": "https://github.com/PUNISHER9354/DTU-Robocon-CAD-Design",
+    "links": [
+      {
+        "label": "篮球机器人 STEP 文件页",
+        "url": "https://github.com/PUNISHER9354/DTU-Robocon-CAD-Design/blob/main/Basketball%20Robot.STEP"
+      }
+    ],
+    "aliases": [
+      "PUNISHER9354"
+    ]
+  },
+  {
+    "id": "gh-i48",
+    "title": "机构设计与加工",
+    "school": "UTM",
+    "team": "",
+    "year": 2023,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "CAD",
+      "加工"
+    ],
+    "summary": "机构设计、加工与机器人开发。可从 CAD、Documentation 查起。",
+    "url": "https://github.com/fannzikei-engineer/abu-robocon-2023-mechanism-design",
+    "links": [],
+    "aliases": [
+      "fannzikei-engineer"
+    ]
+  },
+  {
+    "id": "gh-i60",
+    "title": "取球、传球与踢球机构",
+    "school": "VIIT",
+    "team": "",
+    "year": 2020,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "取球",
+      "STEP"
+    ],
+    "summary": "可查看取传球、接球、踢球和传球车总装的 STEP 文件。",
+    "url": "https://github.com/HiLo007/VIIT_Robocon2020_CAD_Models",
+    "links": [
+      {
+        "label": "传球车总装",
+        "url": "https://github.com/HiLo007/VIIT_Robocon2020_CAD_Models/blob/master/Passing%20Robot%20Full%20Assembly.step"
+      },
+      {
+        "label": "接球机构",
+        "url": "https://github.com/HiLo007/VIIT_Robocon2020_CAD_Models/blob/master/Ball%20Recieve.step"
+      },
+      {
+        "label": "踢球机构",
+        "url": "https://github.com/HiLo007/VIIT_Robocon2020_CAD_Models/blob/master/Kicking.step"
+      },
+      {
+        "label": "取传球机构",
+        "url": "https://github.com/HiLo007/VIIT_Robocon2020_CAD_Models/blob/master/Ball%20Pick%20And%20Pass.step"
+      }
+    ],
+    "aliases": [
+      "HiLo007"
+    ]
+  },
+  {
+    "id": "gh-i111",
+    "title": "SolidWorks 机械设计",
+    "school": "Astros",
+    "team": "",
+    "year": 2020,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "SolidWorks"
+    ],
+    "summary": "按 kicking 和 piston_kicking 两个目录对照踢球机构的 SolidWorks 设计。",
+    "url": "https://github.com/RakshaPawar108/Astros2020_Solidworks",
+    "links": [],
+    "aliases": [
+      "RakshaPawar108"
+    ]
+  },
+  {
+    "id": "gh-i82",
+    "title": "防守机器人设计文档",
+    "school": "Phenikaa University",
+    "team": "PKA-03",
+    "year": null,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "防守机器人",
+      "结构",
+      "硬件",
+      "固件"
+    ],
+    "summary": "PKA-03 的防守机器人项目，机械设计、硬件、固件与实物图片分目录展示。",
+    "url": "https://github.com/manhtienvu-vn/Defensive_Robot",
+    "links": [
+      {
+        "label": "机械设计目录",
+        "url": "https://github.com/manhtienvu-vn/Defensive_Robot/tree/master/3.%20Mechanical"
+      }
+    ],
+    "aliases": [
+      "manhtienvu-vn"
+    ]
+  },
+  {
+    "id": "gh-i136",
+    "title": "台阶攀爬机构概念设计",
+    "school": "soumyalokhande7",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "台阶",
+      "概念设计",
+      "CAD"
+    ],
+    "summary": "台阶攀爬机构的设计思路与 CAD 效果展示，首页未见可编辑的整套装配文件。",
+    "url": "https://github.com/soumyalokhande7/Robocon-2026",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i47",
+    "title": "篮球投掷机构 CAD",
+    "school": "EakamjitSingh",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "投掷",
+      "篮球",
+      "气动",
+      "SolidWorks",
+      "装配体"
+    ],
+    "summary": "篮球投掷机构的 SolidWorks 设计，包含总装和气动执行器装配文件。",
+    "url": "https://github.com/EakamjitSingh/Robocon2025",
+    "links": [
+      {
+        "label": "投掷机构总装",
+        "url": "https://github.com/EakamjitSingh/Robocon2025/blob/main/FInal%20Assembly.SLDASM"
+      },
+      {
+        "label": "气动执行器总装",
+        "url": "https://github.com/EakamjitSingh/Robocon2025/blob/main/Pneumatic%20Acuuator%20Assembly.SLDASM"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i12",
+    "title": "代码、PCB 与机械模型",
+    "school": "Arker123",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "PCB",
+      "比赛视频",
+      "整车"
+    ],
+    "summary": "作者简介提到代码、PCB 及 CAD。Stage-1 下可见演示视频和阶段资料，未确认可编辑模型。",
+    "url": "https://github.com/Arker123/Robocon-2k25",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i131",
+    "title": "兔与象的机构设计与分析",
+    "school": "Shubham-Shivalkar",
+    "team": "",
+    "year": 2023,
+    "track": "国际",
+    "type": "机械",
+    "robot": "ER + RR",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "可从 ROBOCON2023.pdf 查看象与兔机器人设计及全向传动方案。",
+    "url": "https://github.com/Shubham-Shivalkar/Advanced-Actuation-and-Holonomic-Drive-Design-Robocon-2023-",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i108",
+    "title": "机器人 CAD 模型",
+    "school": "Pratyunmis",
+    "team": "",
+    "year": 2019,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "CAD"
+    ],
+    "summary": "CAD。仓库名为 Rb_19-CAD-Models。",
+    "url": "https://github.com/Pratyunmis/Rb_19-CAD-Models",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i11",
+    "title": "ABU 装配视图与运动研究",
+    "school": "aniruddha-p-singh",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "机械",
+    "robot": "",
+    "tags": [
+      "机械设计"
+    ],
+    "summary": "通过装配视图、渲染和运动研究了解结构。完整模型格式待核。",
+    "url": "https://github.com/aniruddha-p-singh/ABU-Robocon-CAD",
+    "links": [
+      {
+        "label": "运动研究",
+        "url": "https://github.com/aniruddha-p-singh/ABU-Robocon-CAD/tree/main/Motion_Study"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i20",
+    "title": "投掷机构控制程序",
+    "school": "BibekShrestha",
+    "team": "",
+    "year": 2017,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "投掷",
+      "控制"
+    ],
+    "summary": "ABU 2017 投掷机构的控制项目，程序入口见 main.cpp。",
+    "url": "https://github.com/BibekShrestha/2017Throwingmechanism",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i73",
+    "title": "全向底盘与上台阶控制",
+    "school": "krish0531-s",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "台阶",
+      "全向轮",
+      "驱动",
+      "控制"
+    ],
+    "summary": "可对照全向底盘程序和手动上台阶程序，再查 CombinedCode 中的联动控制。",
+    "url": "https://github.com/krish0531-s/Mechanisms_Robocon",
+    "links": [
+      {
+        "label": "手动上台阶",
+        "url": "https://github.com/krish0531-s/Mechanisms_Robocon/blob/main/ManualStepClimbingCode.ino"
+      },
+      {
+        "label": "全向驱动",
+        "url": "https://github.com/krish0531-s/Mechanisms_Robocon/blob/main/OmniDriveCode.ino"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i5",
+    "title": "R2 上下位机与固件",
+    "school": "ABUROBONEMA",
+    "team": "KRAI",
+    "year": 2026,
+    "track": "国际",
+    "type": "综合",
+    "robot": "R2",
+    "tags": [
+      "下位机",
+      "ROS 2"
+    ],
+    "summary": "R2 ROS 2 与固件参考。可从 docs、src 查起。",
+    "url": "https://github.com/aburobonema-krai/robocon2026-R2",
+    "links": [],
+    "aliases": [
+      "aburobonema-krai"
+    ]
+  },
+  {
+    "id": "gh-i182",
+    "title": "R2 自主系统",
+    "school": "Team Vulcans",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "算法"
+    ],
+    "summary": "R2 自主系统。仓库名为 robocon26。",
+    "url": "https://github.com/yashdoke7/robocon26",
+    "links": [],
+    "aliases": [
+      "yashdoke7"
+    ]
+  },
+  {
+    "id": "gh-i114",
+    "title": "DD Robocon 视觉与仿真",
+    "school": "Team CiPHER",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "视觉",
+      "仿真",
+      "ROS 2"
+    ],
+    "summary": "DD Robocon，ROS 2、视觉和仿真。",
+    "url": "https://github.com/Robocon-Team-CiPHER/DD-Robocon-2026-Programming",
+    "links": [],
+    "aliases": [
+      "Robocon-Team-CiPHER"
+    ]
+  },
+  {
+    "id": "gh-i37",
+    "title": "OpenVision 实时感知",
+    "school": "FPT University",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "实时感知。可从 docker、docs 查起。",
+    "url": "https://github.com/Dacekey/OpenVisionABU26",
+    "links": [],
+    "aliases": [
+      "Dacekey"
+    ]
+  },
+  {
+    "id": "gh-i117",
+    "title": "双车电机与 Arduino 控制",
+    "school": "IIT Delhi",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "电控",
+    "robot": "R1 + R2",
+    "tags": [
+      "电机"
+    ],
+    "summary": "R1 与 R2 电机控制，Arduino。",
+    "url": "https://github.com/Sakshi-2009/R1-And-R2-Code-IIT-Delhi-Abu-Robocon-",
+    "links": [],
+    "aliases": [
+      "Sakshi-2009"
+    ]
+  },
+  {
+    "id": "gh-i22",
+    "title": "整车板卡展示",
+    "school": "VIT Pune",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "整车"
+    ],
+    "summary": "板卡展示。仓库名为 Robocon-2025-BRACTs-VIT-Pune-boards。",
+    "url": "https://github.com/ChaosKinggg/Robocon-2025-BRACTs-VIT-Pune-boards",
+    "links": [],
+    "aliases": [
+      "ChaosKinggg"
+    ]
+  },
+  {
+    "id": "gh-i3",
+    "title": "机器人组件总仓",
+    "school": "aarnav03",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "组件总仓。仓库名为 robocon_2026。",
+    "url": "https://github.com/aarnav03/robocon_2026",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i35",
+    "title": "夹爪与驱动程序",
+    "school": "Crypstick",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "夹爪",
+      "驱动"
+    ],
+    "summary": "夹爪、驱动与文档目录。可从 documentationMaterial、lib 查起。",
+    "url": "https://github.com/Crypstick/Robocon2026",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i141",
+    "title": "R2 操作面板",
+    "school": "tawanNophaket",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "控制"
+    ],
+    "summary": "R2 操作面板。仓库名为 R2-ABU。",
+    "url": "https://github.com/tawanNophaket/R2-ABU",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i146",
+    "title": "ToF、舵机与行走电机",
+    "school": "TheNityant",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "电机"
+    ],
+    "summary": "ToF、舵机与行走电机。仓库名为 ROBOCON_2026_COMPLETE_BOT。",
+    "url": "https://github.com/TheNityant/ROBOCON_2026_COMPLETE_BOT",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i152",
+    "title": "R2 测试指南与 ROS 2",
+    "school": "VedantKaulgekar",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "ROS 2"
+    ],
+    "summary": "R2 测试指南与 ROS 2。可从 ros2_ws/src 查起。",
+    "url": "https://github.com/VedantKaulgekar/ABU-Robocon-2026",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i153",
+    "title": "R2 混合 A* 路径搜索",
+    "school": "veeru413",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "算法"
+    ],
+    "summary": "R2 路径搜索。可从 Documentation.md 查起。",
+    "url": "https://github.com/veeru413/robocon-r2-hybrid-astar-navigation",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i181",
+    "title": "R2 Gazebo 仿真",
+    "school": "Xtroncs",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "算法",
+    "robot": "R2",
+    "tags": [
+      "仿真",
+      "Gazebo"
+    ],
+    "summary": "R2 Gazebo 仿真。仓库名为 Gazebo-Simulation-R2。",
+    "url": "https://github.com/Xtroncs/Gazebo-Simulation-R2",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i134",
+    "title": "篮球机器人控制系统",
+    "school": "SiChiTong",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "篮球",
+      "ESP32"
+    ],
+    "summary": "篮球 ROS、ESP32 和 Arduino。",
+    "url": "https://github.com/SiChiTong/robocon-2025",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i45",
+    "title": "半自动机器人 ROS 2",
+    "school": "E12-CO",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "ROS 2"
+    ],
+    "summary": "半自动机器人。可从 R1、R2 查起。",
+    "url": "https://github.com/E12-CO/abu2025_ros2",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i92",
+    "title": "篮球机器人定位",
+    "school": "NarenTheNumpkin",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "篮球",
+      "定位"
+    ],
+    "summary": "篮球机器人定位。仓库名为 Basketball-robot-localization。",
+    "url": "https://github.com/NarenTheNumpkin/Basketball-robot-localization",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i145",
+    "title": "篮球接球、运球与投篮展示",
+    "school": "thegbson4u",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "篮球"
+    ],
+    "summary": "篮球机器人的接球、运球与投篮演示，仓库首页主要提供图片和视频。",
+    "url": "https://github.com/thegbson4u/Semi-Automatic-Basketball-Playing-Robot-ABU-Robocon-2025",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i79",
+    "title": "R1 控制转接板",
+    "school": "Loki045",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "R1",
+    "tags": [
+      "转接板"
+    ],
+    "summary": "R1 控制转接板。仓库名为 R1_Robocon_24_Breakout。",
+    "url": "https://github.com/Loki045/R1_Robocon_24_Breakout",
+    "links": [
+      {
+        "label": "R2 传感器转接板",
+        "url": "https://github.com/Loki045/R2_Robocon_24_Breakout_devboard"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i80",
+    "title": "R2 传感器转接板",
+    "school": "Loki045",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "R2",
+    "tags": [
+      "传感器",
+      "转接板"
+    ],
+    "summary": "R2 传感器转接板。仓库名为 R2_Robocon_24_Breakout_devboard。",
+    "url": "https://github.com/Loki045/R2_Robocon_24_Breakout_devboard",
+    "links": [
+      {
+        "label": "R1 控制转接板",
+        "url": "https://github.com/Loki045/R1_Robocon_24_Breakout"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i17",
+    "title": "CRN 电路板设计",
+    "school": "ashna-g51",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电路",
+      "PCB"
+    ],
+    "summary": "PCB。可从 pcb_v1.SchDoc 查起。",
+    "url": "https://github.com/ashna-g51/CRN-PCB-2024",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i67",
+    "title": "自动移动 PID 控制",
+    "school": "Jayinaksha",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "PID"
+    ],
+    "summary": "自动移动 PID。仓库名为 Autobot_Robocon_2024。",
+    "url": "https://github.com/Jayinaksha/Autobot_Robocon_2024",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i130",
+    "title": "四轮全向底盘",
+    "school": "Shreyash170304",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "电控",
+    "robot": "R1",
+    "tags": [
+      "全向轮",
+      "底盘"
+    ],
+    "summary": "四轮全向底盘。仓库名为 DD-ROBOCON-2024-Robot-1-4WD-Holonomic-Omni-directional-Robot-。",
+    "url": "https://github.com/Shreyash170304/DD-ROBOCON-2024-Robot-1-4WD-Holonomic-Omni-directional-Robot-",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i183",
+    "title": "球体检测与跟踪",
+    "school": "Yesitsyashu",
+    "team": "",
+    "year": 2024,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "球的检测与跟踪。仓库名为 Robocon2024。",
+    "url": "https://github.com/Yesitsyashu/Robocon2024",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i13",
+    "title": "三全向轮与编码器",
+    "school": "arthurhzna",
+    "team": "",
+    "year": 2023,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "编码器"
+    ],
+    "summary": "三全向轮与编码器。仓库名为 RobotRobocon2023。",
+    "url": "https://github.com/arthurhzna/RobotRobocon2023",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i128",
+    "title": "三轮全向 PID 控制",
+    "school": "shivamkurzekar",
+    "team": "",
+    "year": 2019,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "PID"
+    ],
+    "summary": "三轮全向 PID。仓库名为 Robocon-2019-3WD-Holonomic-PID-Robot。",
+    "url": "https://github.com/shivamkurzekar/Robocon-2019-3WD-Holonomic-PID-Robot",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i129",
+    "title": "橄榄球机器人",
+    "school": "shivamkurzekar",
+    "team": "",
+    "year": 2020,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "橄榄球机器人。仓库名为 Robocon-2020-Rugby-Robot。",
+    "url": "https://github.com/shivamkurzekar/Robocon-2020-Rugby-Robot",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i19",
+    "title": "电路板设计",
+    "school": "bhu1deo",
+    "team": "",
+    "year": 2018,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电路",
+      "PCB"
+    ],
+    "summary": "PCB。仓库名为 ROBOCON-2018-PCBs。",
+    "url": "https://github.com/bhu1deo/ROBOCON-2018-PCBs",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i42",
+    "title": "参赛机器人",
+    "school": "DRISHTI-SVNIT",
+    "team": "",
+    "year": 2017,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "机器人。可从 pcb-designs 查起。",
+    "url": "https://github.com/DRISHTI-SVNIT/Robocon2017",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i65",
+    "title": "PID 控制器",
+    "school": "hrishikeshNK",
+    "team": "",
+    "year": 2016,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "PID"
+    ],
+    "summary": "PID。可从 Main.ino 查起。",
+    "url": "https://github.com/hrishikeshNK/PID-Controller-for-Robocon-2016",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i6",
+    "title": "CAN 电路与 VESC 原型",
+    "school": "aidanchan0623",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "硬件",
+    "robot": "",
+    "tags": [
+      "电路",
+      "CAN"
+    ],
+    "summary": "CAN 硬件与 VESC 原型。可从 docs、firmware 查起。",
+    "url": "https://github.com/aidanchan0623/REC-CANDrive",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i14",
+    "title": "四轮全向底盘",
+    "school": "ArvindShivanshu",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "全向轮",
+      "底盘"
+    ],
+    "summary": "四轮全向。可从 src、package-lock.json 查起。",
+    "url": "https://github.com/ArvindShivanshu/t-8-robocon",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i18",
+    "title": "双 ESP32 底盘与操作臂",
+    "school": "BhavyaDesai1020",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "底盘",
+      "ESP32"
+    ],
+    "summary": "双 ESP32 底盘与操作臂。可从 Control_Tuning 查起。",
+    "url": "https://github.com/BhavyaDesai1020/Holonomic-Robot-Firmware",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i156",
+    "title": "北宁地方赛麦轮与循迹",
+    "school": "vthinh-la",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "电控",
+    "robot": "",
+    "tags": [
+      "麦轮"
+    ],
+    "summary": "越南北宁地方赛，麦轮与循迹，非 ABU 主赛。",
+    "url": "https://github.com/vthinh-la/ICTU-Robocon-BacNinh",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i93",
+    "title": "TR 与 BR 概念模型展示",
+    "school": "nemoriesmx",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "综合",
+    "robot": "BR + TR",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "越南语 TR 与 BR 概念阶段文档、模型展示和幻灯。",
+    "url": "https://github.com/nemoriesmx/robocon2027",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i70",
+    "title": "BR 自主导航",
+    "school": "jiean2306",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "导航"
+    ],
+    "summary": "BR 自主导航。可从 docs、packages/br_nav_sandbox 查起。",
+    "url": "https://github.com/jiean2306/br-software",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i126",
+    "title": "HUROS 双机仿真",
+    "school": "shinichiba",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "BR + TR",
+    "tags": [
+      "仿真"
+    ],
+    "summary": "HUROS 双机仿真。仓库名为 robocon2027_competition_ws。",
+    "url": "https://github.com/shinichiba/robocon2027_competition_ws",
+    "links": [
+      {
+        "label": "BR 单机仿真",
+        "url": "https://github.com/shinichiba/robocon2027_simulator_ws"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i127",
+    "title": "BR 单机仿真",
+    "school": "shinichiba",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "仿真"
+    ],
+    "summary": "Builder Robot 单机仿真。",
+    "url": "https://github.com/shinichiba/robocon2027_simulator_ws",
+    "links": [
+      {
+        "label": "HUROS 双机仿真",
+        "url": "https://github.com/shinichiba/robocon2027_competition_ws"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gh-i135",
+    "title": "TR 遥控界面",
+    "school": "SokleapChhorn",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "电控",
+    "robot": "TR",
+    "tags": [
+      "遥控",
+      "ESP32"
+    ],
+    "summary": "TR 遥控界面。仓库名为 H12-ESP32-GUI。",
+    "url": "https://github.com/SokleapChhorn/H12-ESP32-GUI",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i46",
+    "title": "机器人监测与控制",
+    "school": "E12-CO",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "ABU 机器人监测与控制。仓库名为 ABU2027_Robot_Web_App。",
+    "url": "https://github.com/E12-CO/ABU2027_Robot_Web_App",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-i85",
+    "title": "麦轮底盘仿真",
+    "school": "mohamed1685",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "麦轮",
+      "底盘",
+      "仿真"
+    ],
+    "summary": "麦轮仿真，赛制待核。仓库名为 robocon2027_mecanum_simulation。",
+    "url": "https://github.com/mohamed1685/robocon2027_mecanum_simulation",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p6",
+    "title": "BR 自主系统",
+    "school": "Adarsh4our",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "BR",
+    "tags": [
+      "算法"
+    ],
+    "summary": "ABU 2027 BR 自主系统。",
+    "url": "https://github.com/Adarsh4our/Robocon-2027",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p33",
+    "title": "ITER Robotics 机器人方案",
+    "school": "DebugDroid-15",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "ITER Robotics Club 2027 方案。",
+    "url": "https://github.com/DebugDroid-15/Robocon-2027_ITERRoboticsClub",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p82",
+    "title": "ABU 自主控制",
+    "school": "luongngoctu3010",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "主控"
+    ],
+    "summary": "ABU 自主控制。仓库名为 Robocon2027。",
+    "url": "https://github.com/luongngoctu3010/Robocon2027",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p132",
+    "title": "ABU 赛场",
+    "school": "thanratanak",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "场地"
+    ],
+    "summary": "场地。可从 docs、launch 查起。",
+    "url": "https://github.com/thanratanak/robocon2027_field",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p36",
+    "title": "R1 与 R2 软件总仓",
+    "school": "DivyavardhanSingh",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "综合",
+    "robot": "R1 + R2",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "R1 和 R2 软件总仓。可从 docs/images 查起。",
+    "url": "https://github.com/DivyavardhanSingh/ROBOCON-2026-",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p11",
+    "title": "ABU 场地 ROS 2 仿真",
+    "school": "Alteza7",
+    "team": "",
+    "year": 2026,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "仿真",
+      "ROS 2"
+    ],
+    "summary": "ROS 2 场地。仓库名为 ABU-ROBOCON-2026-Field-ROS2。",
+    "url": "https://github.com/Alteza7/ABU-ROBOCON-2026-Field-ROS2",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p102",
+    "title": "R2 麦轮、激光与编码器",
+    "school": "Phumint",
+    "team": "",
+    "year": null,
+    "track": "国际",
+    "type": "电控",
+    "robot": "R2",
+    "tags": [
+      "麦轮",
+      "编码器",
+      "激光"
+    ],
+    "summary": "R2 麦轮、激光与编码器。仓库名为 r2_ws。",
+    "url": "https://github.com/Phumint/r2_ws",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p56",
+    "title": "KRAI 双车工程",
+    "school": "Heroes-UGM",
+    "team": "",
+    "year": 2025,
+    "track": "国际",
+    "type": "综合",
+    "robot": "R1 + R2",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "Heroes UGM 2025 KRAI 印尼赛，Robot 1、Robot 2 分目录。",
+    "url": "https://github.com/Heroes-UGM/KRAI-2025",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p73",
+    "title": "日本 NHK 学生赛项目",
+    "school": "KeioRoboticsAssociation",
+    "team": "",
+    "year": 2023,
+    "track": "国际",
+    "type": "综合",
+    "robot": "",
+    "tags": [
+      "项目资料"
+    ],
+    "summary": "日本 NHK 2023 项目。说明页可查各パッケージについて。",
+    "url": "https://github.com/KeioRoboticsAssociation/nhk2023_ilias",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-p74",
+    "title": "日本 NHK 策略探索工具",
+    "school": "kotek-7",
+    "team": "",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "算法"
+    ],
+    "summary": "日本 NHK 学生赛 2027 策略探索工具。",
+    "url": "https://github.com/kotek-7/gakusei-robocon",
+    "links": [],
+    "aliases": []
+  },
+  {
+    "id": "gh-r66",
+    "title": "ABU 场地 MuJoCo 仿真",
+    "school": "桂林航天工业学院",
+    "team": "漓光",
+    "year": 2027,
+    "track": "国际",
+    "type": "算法",
+    "robot": "",
+    "tags": [
+      "场地",
+      "MuJoCo",
+      "仿真",
+      "ABU"
+    ],
+    "summary": "ABU 2027 场地的静态和道具可动两版模型。分别查 field.xml 和 field_with_objects.xml，注意与国内赛题区分。",
+    "url": "https://github.com/heartpain-kong/rc2027_field",
+    "links": [],
+    "aliases": [
+      "heartpain-kong"
+    ]
+  }
+]
